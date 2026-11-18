@@ -65,4 +65,5 @@ Each push costs 15 of 300 free Netlify credits per month. Collect several small 
 
 - If the build fails with `No module named bs4`, run `python3 -m pip install --user beautifulsoup4`.
 - If preview port 8000 is busy, run `python3 src/preview.py 8001`.
+- If the build stops with `Directory not empty: '… 2'` (for example `public/assets 2`), macOS/iCloud has made a duplicate folder inside `public/`, because the repo sits on the Desktop, which iCloud syncs. Delete only those duplicates in `public/` (`find public -name '* 2' -prune -exec rm -rf {} +`) and build again. A failed build leaves `public/` half empty, so always check `git status` / `git diff --stat` before committing: if `public/` shows many deleted files, rebuild first. Moving the repo out of the Desktop would stop this, but GitHub Desktop would then need the new location (File → Add Local Repository).
 - If a push was wrong, fix it and push again, or undo it with `git revert HEAD` and push. Netlify can also roll back under Deploys → choose an older deploy → "Publish deploy".
