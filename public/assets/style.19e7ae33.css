@@ -371,6 +371,10 @@ a.chip:hover{background:var(--mint);color:var(--navy)}
 .faq-item[open] .plus{transform:rotate(45deg);background:var(--navy);color:#fff}
 .faq-body{padding:2px 4px 32px;max-width:66ch}
 .faq-body > * + *{margin-top:1em}
+.faq-body ul.faq-points{padding-left:1.3em;list-style:disc}
+.faq-body ul.faq-points li + li{margin-top:.35em}
+.faq-info{display:flex;gap:12px;align-items:flex-start;background:var(--mint-soft);border-radius:14px;padding:14px 18px;color:var(--navy);font-weight:600}
+.faq-info .icon{flex:none;width:24px;height:24px;margin-top:2px;color:var(--teal-strong)}
 .criteria{list-style:none;display:grid;gap:16px;counter-reset:c}
 .criteria li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;counter-increment:c}
 .criteria li::before{content:counter(c);width:40px;height:40px;border-radius:50%;background:var(--mint-soft);color:var(--navy);display:grid;place-items:center;font-family:var(--mono);font-weight:600}
