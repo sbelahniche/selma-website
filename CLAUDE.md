@@ -27,9 +27,10 @@ Each push costs 15 of 300 free Netlify credits per month. Collect several small 
 | English page `/en` (since Nov 2026): one core page for English-speaking patients and relatives abroad, "therapy in English on request". Page div `id="en"` with `data-lang="en"` (sets `<html lang="en">`, translates header/footer labels in `export.py`) and `data-landing` (slim header). Linked from the footer ("English") and the Kontakt page; `/` and `/en` point to each other via hreflang (`HREFLANG` in `export.py`). Its FAQ is repeated in the page's JSON-LD, so change both together. Keep its facts (costs, districts, contact) in sync with the German pages | `src/body.html`, title/description in `src/content/seo.json` |
 | FAQ (shown on Start and Leistungen) | `src/faq.html` |
 | Ratgeber articles (blog) | `src/content/articles.json` (images: `src/img/art-<slug>.webp`) |
-| Info pages: AGB, Verträge, Jobs, Impressum, Datenschutz, Videotherapie … | `src/content/pages.json` |
+| Info pages: AGB, Verträge, Jobs, Impressum, Datenschutz … | `src/content/pages.json` |
 | Downloads (flyer with Verordnungshilfe: `/selma-zuhause-flyer.pdf`) | `src/static/` |
 | Online-Beratung per Video: **paused since Nov 2026**, Kathleen doesn't want to promote it for now. Page, footer link, FAQ item ("Ich wohne nicht in Berlin oder Brandenburg …"), the `llms.txt` section and the mention in section 7 of the Datenschutzerklärung are removed; `/online-beratung` redirects (302) to `/kontakt` in `_redirects`. To bring it back, restore them from git history (before commit "Online-Beratung pausiert") and remove the 302 | `src/body.html`, `src/faq.html`, `src/static/llms.txt`, `src/content/pages.json` |
+| Videotherapie: **paused since Nov 2026**, RED connect is no longer used. The page `/videotherapie` (in `pages.json`), item 5 on `/patienteninformationen` ("vier Dokumente"), the sentence on `/fuer-aerzte`, section 7 of the Datenschutzerklärung (later sections renumbered) and the `llms.txt` mentions are removed; `/videotherapie` redirects (302) to `/patienteninformationen` in `_redirects`. To bring it back with a new video tool, restore them from git history (before commit "Videotherapie pausiert"), replace RED connect with the new provider everywhere (also in the Patienteninformation Datenschutz) and remove the 302 | `src/content/pages.json`, `src/body.html`, `src/static/llms.txt` |
 | Appointments (Hausbesuch) | **No online booking since Nov 2026.** Kathleen removed Doctolib from the whole site because booking there was too complicated for her visitors and requests dropped. Buttons say "Rückruf anfordern" (→ `/kontakt`) and "Anrufen: 030 3758 0867". Don't add booking links again unless she asks |
 | Workshops: **paused since Oct 2026**, pages not built, old URLs redirect (301 since Nov 2026, so Google drops the old results) in `_redirects`. To bring them back, restore the overview page and `{{WS_…}}` placeholders in `body.html` and the `workshops` calls in `build.py` from git history (before commit "Workshops pausiert"), then remove those 301s and put the workshop paragraph back into section 6 of the Datenschutzerklärung (git history) | `src/content/workshops.json`, `src/workshops.py` (kept) |
 | Page titles, meta descriptions, noindex (SEO) | `src/content/seo.json` |
@@ -59,7 +60,7 @@ Each push costs 15 of 300 free Netlify credits per month. Collect several small 
   - Atkinson Hyperlegible font, body text at least 18 px, contrast at least 4.5:1.
   - Address readers as "Sie", in a calm and concrete tone.
 - Don't add new libraries, frameworks or build tools. The site is plain HTML/CSS/JS built by Python (only dependency: `beautifulsoup4`).
-- Check after building: the build prints `built 27 pages` (more if pages were added; the old job ad `/jobs-ergotherapie-berlin` was replaced in Nov 2026 by the general `/jobs` page and redirects there with a 301) with no error.
+- Check after building: the build prints `built 26 pages` (more if pages were added; the old job ad `/jobs-ergotherapie-berlin` was replaced in Nov 2026 by the general `/jobs` page and redirects there with a 301) with no error.
 
 ## If something breaks
 

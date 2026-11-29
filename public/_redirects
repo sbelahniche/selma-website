@@ -11,3 +11,5 @@
 /jobs-ergotherapie-berlin   /jobs   301
 # Online-Beratung pausiert (Nov. 2026): vorübergehend (302) zum Kontakt
 /online-beratung   /kontakt   302
+# Videotherapie pausiert (Nov. 2026, RED connect nicht mehr im Einsatz): vorübergehend (302) zu den Patienteninformationen
+/videotherapie   /patienteninformationen   302
