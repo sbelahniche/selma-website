@@ -406,6 +406,9 @@
       .catch(function () { sOut.hidden = false; sOut.textContent = "Die Suche ist gerade nicht verfügbar."; });
   });
 
+  /* ---------- Karte: auf schmalen Bildschirmen mittig starten (Karlshorst) ---------- */
+  document.querySelectorAll(".karte-scroll").forEach(function (el) { el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; });
+
   /* ---------- Boot ---------- */
   armReveals(document.getElementById("main"), false);
   frame();

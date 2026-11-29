@@ -286,9 +286,30 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
 .gebiet .section-head{margin-bottom:28px}
 .gebiet-list{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0}
 .gebiet-list li{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:999px;background:var(--white);color:var(--navy);font-size:var(--fs-body);font-weight:700;box-shadow:0 8px 20px -16px rgba(28,57,76,.6)}
-.gebiet-group + .gebiet-group{margin-top:32px}
-.gebiet-group h3{margin-bottom:14px}
 .gebiet-note{margin-top:28px;max-width:60ch}
+.gebiet-jump{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:48px;font-weight:700}
+.gebiet-jump .icon{width:22px;height:22px}
+/* Einzugsgebiet-Karte (/einzugsgebiet), gezeichnet von src/karte.py */
+.karte{margin:0 auto 48px;max-width:1000px}
+.karte-scroll{overflow-x:auto;border-radius:24px;background:var(--white);box-shadow:0 18px 40px -30px rgba(28,57,76,.55)}
+.karte-svg{display:block;width:100%;min-width:720px;height:auto}
+.karte-svg .ot{fill:var(--mist)}
+.karte-svg .ot.is-served{fill:#d6eaeb}
+.karte-svg .ot-line{fill:none;stroke:rgba(3,122,127,.24);stroke-width:1.2;stroke-linejoin:round}
+.karte-svg .rings path{fill:var(--teal);fill-opacity:.075}
+.karte-svg .wa{fill:var(--white)}
+.karte-svg .wl{fill:none;stroke:var(--white);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.karte-svg text{font-family:var(--font);text-anchor:middle;paint-order:stroke;stroke:var(--white);stroke-width:3px;stroke-linejoin:round}
+.karte-svg .lb{font-size:10px;font-weight:700;fill:var(--navy)}
+.karte-svg .lb-o{font-size:9px;fill:#5b6d77}
+.karte-svg .lb-k{font-size:8px;font-style:italic;fill:#3f5562}
+.karte-svg .lb-w{font-size:8px;font-style:italic;fill:#1d4f73}
+.karte-svg .pin circle{fill:var(--navy);stroke:var(--white);stroke-width:2.5}
+.karte figcaption{margin-top:16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.karte-quelle{margin-top:6px;font-size:16px;color:#5b6d77}
+.karte-quelle a{color:inherit}
+.karte-pin{width:14px;height:14px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 3px var(--white),0 0 0 4px rgba(28,57,76,.25);flex:none}
+.gebiet-karte-h2{margin-bottom:20px}
 .gebiet-note a{color:var(--teal-strong);font-weight:700;white-space:nowrap}
 
 /* Kosten (dark) */
@@ -537,15 +558,15 @@ a.chip:hover{background:var(--mint);color:var(--navy)}
 .prose .fig-small{max-width:210px;margin-inline:auto}
 .prose .fig-small img{border-radius:0}
 .prose hr{border:0;height:10px;max-width:220px;margin:2.6em 0 0;background:repeating-linear-gradient(90deg,var(--peach) 0 18px,transparent 18px 32px)}
-.prose .article-cta{
+:is(.prose,.gebiet) .article-cta{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:16px 20px;margin-top:1.4em;
   padding:clamp(22px,3vw,32px);border-radius:var(--r-card);background:var(--navy);color:#fff;font-weight:700;line-height:1.4;--focus:var(--peach)
 }
-.prose .article-cta a:not(.btn){color:var(--mint);text-decoration-color:var(--mint);white-space:nowrap}
-.prose .article-cta a:not(.btn):hover{color:#fff;text-decoration-color:#fff}
-.prose .article-cta .btn{background:var(--mint);color:var(--navy);text-decoration:none;font-size:1.0625rem}
-.prose .article-cta .btn .btn-ic{background:var(--navy);color:#fff}
-.prose .article-cta .btn:hover{background:#fff;color:var(--navy)}
+:is(.prose,.gebiet) .article-cta a:not(.btn){color:var(--mint);text-decoration-color:var(--mint);white-space:nowrap}
+:is(.prose,.gebiet) .article-cta a:not(.btn):hover{color:#fff;text-decoration-color:#fff}
+:is(.prose,.gebiet) .article-cta .btn{background:var(--mint);color:var(--navy);text-decoration:none;font-size:1.0625rem}
+:is(.prose,.gebiet) .article-cta .btn .btn-ic{background:var(--navy);color:#fff}
+:is(.prose,.gebiet) .article-cta .btn:hover{background:#fff;color:var(--navy)}
 
 
 /* ============ Info pages: Verordnung, Verträge, Jobs, Impressum, Datenschutz ============ */

@@ -42,6 +42,7 @@ def render_body():
     body = body.replace("{{BLOG}}", blog.render() + "\n" + pages.render())
     body = body.replace("{{FAQ_START}}", faq.replace("{{FAQ_ID}}", "faq-start").replace("{{FAQ_CONTACT}}", "#kontakt").replace("{{FAQ_BG}}", ""))
     body = body.replace("{{FAQ_LEIST}}", faq.replace("{{FAQ_ID}}", "faq").replace("{{FAQ_CONTACT}}", "#kontakt").replace("{{FAQ_BG}}", ""))
+    body = body.replace("{{KARTE}}", (B / "content" / "karte.svg").read_text())  # drawn by src/karte.py
     body = re.sub(r"\{\{i:([a-z]+)\}\}", icon, body)
     body = body.replace("{{ext}}", '<span class="sr-only"> (öffnet in neuem Tab)</span>').replace("{{LIVE}}", LIVE)
     assert "{{" not in body, re.findall(r"\{\{[^}]+\}\}", body)
