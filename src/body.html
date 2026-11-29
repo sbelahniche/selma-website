@@ -34,7 +34,7 @@
    "telephone": "+49 30 37580867", "email": "info@selmazuhause.de",
    "address": {"@type": "PostalAddress", "streetAddress": "Blockdammweg 63", "postalCode": "10318", "addressLocality": "Berlin", "addressCountry": "DE"},
    "geo": {"@type": "GeoCoordinates", "latitude": 52.4845, "longitude": 13.5111},
-   "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "State", "name": "Brandenburg"}, {"@type": "AdministrativeArea", "name": "Köpenick"}, {"@type": "AdministrativeArea", "name": "Karlshorst"}, {"@type": "AdministrativeArea", "name": "Treptow"}, {"@type": "AdministrativeArea", "name": "Lichtenberg"}, {"@type": "AdministrativeArea", "name": "Friedrichshain"}, {"@type": "AdministrativeArea", "name": "Charlottenburg-Wilmersdorf"}],
+   "areaServed": [{"@type": "AdministrativeArea", "name": "Friedrichshain", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Lichtenberg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Rummelsburg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Friedrichsfelde", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Karlshorst", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Biesdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Kaulsdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Mahlsdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Treptow", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Plänterwald", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Baumschulenweg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Oberschöneweide", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Niederschöneweide", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Köpenick", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Friedrichshagen", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Rudow", "containedInPlace": {"@type": "City", "name": "Berlin"}}],
    "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}],
    "founder": {"@type": "Person", "name": "Kathleen Olstedt", "jobTitle": "Ergotherapeutin"},
    "knowsLanguage": ["de", "en"],
@@ -49,7 +49,7 @@
           <p class="lead-1">Alltag stärken. Stürzen vorbeugen.</p>
         </div>
         <ul class="hero-facts">
-          <li>{{i:house}}<span><strong>Ergotherapie im <span class="hl">Hausbesuch</span></strong>Berlin &amp; Brandenburg</span></li>
+          <li>{{i:house}}<span><strong>Ergotherapie im <span class="hl">Hausbesuch</span></strong>Rund um Karlshorst &amp; Köpenick</span></li>
           <li>{{i:wallet}}<span><strong>Alle Kassen &amp; privat</strong></span></li>
         </ul>
         <a class="btn btn-primary" href="#kontakt">Rückruf anfordern<span class="btn-ic">{{i:arrow}}</span></a>
@@ -149,17 +149,37 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="gebiet-title" class="rv-split">Wo wir hinkommen</h2>
-        <p class="rv" style="--d:120ms">Wir sind in Berlin und im Umland unterwegs. Insbesondere aber in:</p>
+        <p class="rv" style="--d:120ms">Hausbesuche in diesen Stadtteilen:</p>
       </div>
-      <ul class="gebiet-list rv" style="--d:200ms" role="list">
-        <li>Köpenick</li>
-        <li>Karlshorst</li>
-        <li>Treptow</li>
-        <li>Lichtenberg</li>
-        <li>Friedrichshain</li>
-        <li>Charlottenburg-Wilmersdorf</li>
-      </ul>
-      <p class="gebiet-note rv" style="--d:280ms">Sie wohnen woanders? Fragen Sie trotzdem an: <a class="num" href="tel:+493037580867">030 3758 0867</a>. Wir sagen Ihnen umgehend, ob wir zu Ihnen kommen können.</p>
+      <div class="gebiet-groups">
+        <div class="gebiet-group">
+          <h3 class="rv" style="--d:180ms">Berliner Osten</h3>
+          <ul class="gebiet-list rv" style="--d:220ms" role="list">
+            <li>Friedrichshain</li>
+            <li>Lichtenberg</li>
+            <li>Rummelsburg</li>
+            <li>Friedrichsfelde</li>
+            <li>Karlshorst</li>
+            <li>Biesdorf</li>
+            <li>Kaulsdorf</li>
+            <li>Mahlsdorf</li>
+          </ul>
+        </div>
+        <div class="gebiet-group">
+          <h3 class="rv" style="--d:240ms">Berliner Südosten</h3>
+          <ul class="gebiet-list rv" style="--d:280ms" role="list">
+            <li>Treptow</li>
+            <li>Plänterwald</li>
+            <li>Baumschulenweg</li>
+            <li>Oberschöneweide</li>
+            <li>Niederschöneweide</li>
+            <li>Köpenick</li>
+            <li>Friedrichshagen</li>
+            <li>Rudow</li>
+          </ul>
+        </div>
+      </div>
+      <p class="gebiet-note rv" style="--d:300ms">Woanders zu Hause? Ein kurzer Anruf klärt, ob ein Hausbesuch möglich ist: <a class="num" href="tel:+493037580867">030 3758 0867</a>.</p>
     </div>
   </section>
 
@@ -242,7 +262,7 @@
     <div class="wrap">
       <h1 id="leistungen-title" class="rv-split" tabindex="-1">Unsere Leistungen</h1>
       <p class="lead rv" style="--d:120ms"><strong>Wir schauen uns Ihren Alltag und Ihre Wohnung genau an und entwickeln daraus gezielte Maßnahmen für mehr Sicherheit und Selbstständigkeit.</strong></p>
-      <p class="lead rv" style="--d:180ms"><strong>Unsere Leistungen erfolgen im Rahmen einer ergotherapeutischen Behandlung im Hausbesuch in Berlin und Brandenburg.</strong></p>
+      <p class="lead rv" style="--d:180ms"><strong>Unsere Leistungen erfolgen im Rahmen einer ergotherapeutischen Behandlung im Hausbesuch rund um Karlshorst und Köpenick.</strong></p>
       <div class="rv" style="--d:240ms"><a class="jump" href="#faq-kosten">{{i:arrow}}Was übernimmt die Kasse?</a></div>
     </div>
   </section>
@@ -381,7 +401,7 @@
     <div class="wrap">
       <p class="eyebrow rv">Für Ärztinnen und Ärzte</p>
       <h1 id="aerzte-title" class="rv-split" tabindex="-1">Ergotherapie bei Parkinson im Hausbesuch</h1>
-      <p class="lead rv" style="--d:120ms">SELMA Zuhause ist eine auf Parkinson spezialisierte Ergotherapie-Praxis. Wir behandeln ausschließlich im Hausbesuch, in Berlin und Brandenburg. Hier finden Sie, was wir anbieten und welche Angaben die Verordnung braucht.</p>
+      <p class="lead rv" style="--d:120ms">SELMA Zuhause ist eine auf Parkinson spezialisierte Ergotherapie-Praxis. Wir behandeln ausschließlich im Hausbesuch, in ausgewählten Stadtteilen rund um Karlshorst und Köpenick. Hier finden Sie, was wir anbieten und welche Angaben die Verordnung braucht.</p>
       <div class="btn-row rv" style="--d:180ms">
         <a class="btn btn-primary" href="/selma-zuhause-flyer.pdf" type="application/pdf">Infoblatt für Ihre Praxis (PDF)<span class="btn-ic">{{i:arrow}}</span></a>
         <a class="btn btn-ghost" href="tel:+493037580867">030 3758 0867</a>
@@ -475,13 +495,13 @@
 <!-- ======================= ENGLISH ======================= -->
 <div data-page id="en" data-lang="en" data-landing data-title="English-Speaking Occupational Therapy for Parkinson's, Berlin" hidden>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@graph": [{"@type": "MedicalBusiness", "@id": "https://www.selmazuhause.de/#praxis", "name": "SELMA Zuhause", "alternateName": "SELMA Zuhause – Occupational therapy for Parkinson's at home", "description": "Occupational therapy practice in Berlin specialising in Parkinson's disease. Home visits only, in Berlin and Brandenburg. Therapy in German and, on request, in English.", "url": "https://www.selmazuhause.de/", "telephone": "+49 30 37580867", "email": "info@selmazuhause.de", "address": {"@type": "PostalAddress", "streetAddress": "Blockdammweg 63", "postalCode": "10318", "addressLocality": "Berlin", "addressCountry": "DE"}, "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "State", "name": "Brandenburg"}, {"@type": "AdministrativeArea", "name": "Köpenick"}, {"@type": "AdministrativeArea", "name": "Karlshorst"}, {"@type": "AdministrativeArea", "name": "Treptow"}, {"@type": "AdministrativeArea", "name": "Lichtenberg"}, {"@type": "AdministrativeArea", "name": "Friedrichshain"}, {"@type": "AdministrativeArea", "name": "Charlottenburg-Wilmersdorf"}], "knowsLanguage": ["de", "en"]}, {"@type": "WebPage", "@id": "https://www.selmazuhause.de/en#webpage", "url": "https://www.selmazuhause.de/en", "inLanguage": "en", "about": {"@id": "https://www.selmazuhause.de/#praxis"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do you offer occupational therapy for Parkinson's in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on request. Just let us know when you call or write to us."}}, {"@type": "Question", "name": "Is it covered by German health insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With a doctor's prescription, statutory health insurance covers the therapy. You pay the usual co-payment unless you are exempt. Private insurers often reimburse it too. Please check with yours first."}}, {"@type": "Question", "name": "Can I contact you on behalf of a parent or relative in Berlin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can call or write for your family member, also from abroad. We are available Monday to Friday, 9:00 to 18:00 Berlin time."}}, {"@type": "Question", "name": "Who is the therapy for?", "acceptedAnswer": {"@type": "Answer", "text": "For people with Parkinson's, whether recently diagnosed or living with it for years, who want to stay safe and independent at home. You don't need home adaptations or assistive devices to start."}}]}]}
+  {"@context": "https://schema.org", "@graph": [{"@type": "MedicalBusiness", "@id": "https://www.selmazuhause.de/#praxis", "name": "SELMA Zuhause", "alternateName": "SELMA Zuhause – Occupational therapy for Parkinson's at home", "description": "Occupational therapy practice in Berlin specialising in Parkinson's disease. Home visits only, in selected neighbourhoods around Karlshorst and Köpenick (Berlin). Therapy in German and, on request, in English.", "url": "https://www.selmazuhause.de/", "telephone": "+49 30 37580867", "email": "info@selmazuhause.de", "address": {"@type": "PostalAddress", "streetAddress": "Blockdammweg 63", "postalCode": "10318", "addressLocality": "Berlin", "addressCountry": "DE"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Friedrichshain", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Lichtenberg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Rummelsburg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Friedrichsfelde", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Karlshorst", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Biesdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Kaulsdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Mahlsdorf", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Treptow", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Plänterwald", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Baumschulenweg", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Oberschöneweide", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Niederschöneweide", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Köpenick", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Friedrichshagen", "containedInPlace": {"@type": "City", "name": "Berlin"}}, {"@type": "AdministrativeArea", "name": "Rudow", "containedInPlace": {"@type": "City", "name": "Berlin"}}], "knowsLanguage": ["de", "en"]}, {"@type": "WebPage", "@id": "https://www.selmazuhause.de/en#webpage", "url": "https://www.selmazuhause.de/en", "inLanguage": "en", "about": {"@id": "https://www.selmazuhause.de/#praxis"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Do you offer occupational therapy for Parkinson's in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on request. Just let us know when you call or write to us."}}, {"@type": "Question", "name": "Is it covered by German health insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With a doctor's prescription, statutory health insurance covers the therapy. You pay the usual co-payment unless you are exempt. Private insurers often reimburse it too. Please check with yours first."}}, {"@type": "Question", "name": "Can I contact you on behalf of a parent or relative in Berlin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can call or write for your family member, also from abroad. We are available Monday to Friday, 9:00 to 18:00 Berlin time."}}, {"@type": "Question", "name": "Who is the therapy for?", "acceptedAnswer": {"@type": "Answer", "text": "For people with Parkinson's, whether recently diagnosed or living with it for years, who want to stay safe and independent at home. You don't need home adaptations or assistive devices to start."}}]}]}
   </script>
   <section class="page-head bg-mint" aria-labelledby="en-title">
     <div class="wrap">
       <p class="eyebrow rv">In English</p>
       <h1 id="en-title" class="rv-split" tabindex="-1">Occupational therapy for Parkinson's, at home in Berlin</h1>
-      <p class="lead rv" style="--d:120ms">SELMA Zuhause is an occupational therapy practice specialising in Parkinson's disease. We come to your home in Berlin and the surrounding area. Therapy is available in English on request.</p>
+      <p class="lead rv" style="--d:120ms">SELMA Zuhause is an occupational therapy practice specialising in Parkinson's disease. We come to your home in selected neighbourhoods around Karlshorst and Köpenick in east Berlin. Therapy is available in English on request.</p>
       <p class="rv" style="--d:160ms">Not sure if this is right for you? Call us. The first conversation is free and without obligation.</p>
       <div class="btn-row rv" style="--d:200ms">
         <a class="btn btn-primary" href="tel:+493037580867">Call 030 3758 0867<span class="btn-ic">{{i:phone}}</span></a>
@@ -507,7 +527,7 @@
       <p><strong>Ongoing support, for as long as it helps:</strong> you practise at home with your own plan. We come back to deepen, refresh and adjust. New hurdles we tackle together.</p>
 
       <h2>Where we come</h2>
-      <p>We visit people all over Berlin and in the surrounding area, especially in Köpenick, Karlshorst, Treptow, Lichtenberg, Friedrichshain and Charlottenburg-Wilmersdorf. Live somewhere else? Call us, and we will tell you right away whether we can come to you.</p>
+      <p>We visit people in these neighbourhoods only: Friedrichshain, Lichtenberg, Rummelsburg, Friedrichsfelde, Karlshorst, Biesdorf, Kaulsdorf, Mahlsdorf, Treptow, Plänterwald, Baumschulenweg, Oberschöneweide, Niederschöneweide, Köpenick, Friedrichshagen and Rudow. Live somewhere else? Call us, and we will tell you right away whether we can come to you.</p>
 
       <h2>Costs</h2>
       <ul>
