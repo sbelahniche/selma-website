@@ -264,8 +264,8 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
 .collage .c-small-wrap{position:absolute;right:0;bottom:0;width:44%}
 .collage .c-small{aspect-ratio:1;border-radius:var(--r-card);overflow:hidden;border:8px solid var(--mist);background:var(--mist)}
 .collage .c-small img{width:100%;height:100%;object-fit:cover}
-.early h2 .l{display:block}
-.early h2 .l2{color:var(--teal-strong)}
+.early h2 .l,h2.two-line .l{display:block}
+.early h2 .l2,h2.two-line .l2{color:var(--teal-strong)}
 .early .intro{margin-top:18px;font-size:var(--fs-lead);line-height:1.5}
 .principles{list-style:none;display:grid;gap:22px;margin:32px 0 36px}
 .principles li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
@@ -588,6 +588,10 @@ a.chip:hover{background:var(--mint);color:var(--navy)}
 .prose .fig-video video{display:block;width:100%;height:auto;border-radius:var(--r-card);background:var(--navy)}
 .prose .fig-doc{max-width:560px}
 .prose .fig-doc img{border-radius:12px;box-shadow:var(--shadow-lift)}
+/* Slides from a talk: wider than the text column so the slide text stays readable */
+.prose .fig-slide{position:relative;left:50%;width:min(960px,calc(100vw - 2 * var(--gutter)));transform:translateX(-50%)}
+.prose .fig-slide img{border-radius:12px;box-shadow:var(--shadow-lift)}
+.prose figcaption{margin-top:.75em;font-size:1.125rem;line-height:1.5;color:var(--slate)}
 
 
 /* Long German compounds never push the page sideways */

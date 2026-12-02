@@ -14,6 +14,7 @@ CATS = {
 
 # Order as on the live Ratgeber page (featured first, then "Aktuelle Beiträge")
 ORDER = [
+    "feinmotorik-parkinson-tipps",
     "s2k-leitlinie-parkinson-ergotherapie",
     "parkinson-medikamente-nebenwirkungen-alltag",
     "pwr-moves-parkinson-training",
@@ -22,6 +23,11 @@ ORDER = [
 ]
 
 META = {
+    "feinmotorik-parkinson-tipps": dict(
+        cat="bewegung-training", author="Kathleen Olstedt", thumb="blog-haende.webp", tw=1100, th=733,
+        date=("2026-11-30", "30. November 2026"),
+        hero=(1600, 900), alt="Kathleen Olstedt hält ihren Vortrag am Pult der Deutschen Parkinson Vereinigung. Auf der Leinwand die Folie „Mit Medikamenten geht es zügiger. Aber nicht automatisch geschickter.“",
+        excerpt="Knöpfe, Socken, Handy: Warum kleine Handgriffe bei Parkinson oft mühsam werden und fünf Tipps mit kleinen Übungen. Aus dem Vortrag von Kathleen Olstedt, SELMA Zuhause, beim Kreativtag der dPV."),
     "s2k-leitlinie-parkinson-ergotherapie": dict(
         cat="grundlagen-leitlinie", author="Kathleen Olstedt", thumb="blog-leitlinie.webp", tw=1100, th=733,
         date=("2026-11-08", "8. November 2026"),
@@ -55,6 +61,31 @@ INLINE_IMG = {
         "PWR! Twist – Drehen und Rotieren, Beispiel: sich in der Küche umdrehen oder nachts im Bett wenden."),
     "6a12e98eb4c33bf17f4e13d9_LSVT%20Zertifikat.png": ("lsvt-zertifikat.webp", 420, 300, "small", "Siegel: LSVT BIG® Certified"),
 }
+
+# Slides from the talk "Wenn die Hände mal wieder streiken" (dPV-Kreativtag, 13.11.2026), as images in the article
+HAENDE_SLIDES = {
+    "alltag": "Folie „Das fällt am häufigsten schwer“: Balken für Socken anziehen 79 %, Einkaufstüten öffnen 77 %, Knöpfe 74 %, Touchscreen 72 %, Schreiben 68 %",
+    "tablette": "Folie: Mit Medikamenten geht es zügiger, aber nicht automatisch geschickter. Das Tempo wird oft besser, die Fingerkoordination bleibt mühsam. Darum Hand- und Fingerfunktion gezielt üben",
+    "kleiner": "Folie: Bewegungen werden von selbst kleiner, bewusst gegensteuern hilft. Die Handschrift „Liebe Grüße aus Berlin“ einmal immer kleiner werdend, einmal gleichmäßig groß",
+    "automatik": "Folie: Die Hände brauchen jetzt mehr Platz im Kopf. Ohne Parkinson bleibt beim Zuknöpfen Raum fürs Gespräch, mit Parkinson kann Zuknöpfen allein volle Aufmerksamkeit erfordern. Darum eins nach dem anderen",
+    "stress": "Folie: Unter Stress zittern und stocken die Hände. Unter Druck eine zitternde Hand, mit Ruhe eine ruhige Hand. Darum Ruhe statt Druck",
+    "darum": "Folie: Hände brauchen Zuwendung",
+    "vorbereiten": "Folie Tipp 1 von 5: Platz schaffen. Nur eine Sache, in Ruhe. Warum: Die Hände brauchen den ganzen Kopf",
+    "uebung-fokus": "Folie zur kleinen Übung für Tipp 1: Ankommen, atmen, ausrichten",
+    "tipp-laser": "Folie Tipp 2 von 5: Aktivieren. Erst weit, dann fein. Zeichnung einer gespreizten Hand mit Laserstrahlen aus den Fingerspitzen",
+    "uebung-aktivieren": "Folie zur kleinen Übung für Tipp 2: Fingerflicks, erst eine Faust, dann die Finger weit auf",
+    "gross": "Folie Tipp 3 von 5: Power-Wort. „Groß“ sagen, dann bewegen. Sprechblase mit dem Wort „Groß!“",
+    "uebung-gross": "Folie zur kleinen Übung für Tipp 3: Achten in die Luft schreiben. Ohne Wort werden sie kleiner, nach jedem „Groß!“ wieder groß",
+    "knopf-comic": "Folie Tipp 4 von 5: Ansagen treffen. Comic in fünf Bildern: Eine Frau knöpft ihre Strickjacke mit den Ansagen Große Hand, Greifen, Hingucken, Ansetzen, Durchziehen",
+    "tipp-knopf": "Folie zur kleinen Übung für Tipp 4: Faust, Kante, Fläche, laut und im Takt. Zeichnungen einer Hand als Faust, auf der Handkante und flach",
+    "streik": "Folie Tipp 5 von 5: Stopp & Go. Hakt es: anhalten, neu starten. Pause-Zeichen",
+    "uebung-stopp": "Folie zur kleinen Übung für Tipp 5: schnell tippen, „Stopp!“ sagen, groß neu ansetzen",
+    "uebersicht": "Folie: Die fünf Tipps auf einen Blick: Platz schaffen, Aktivieren, Power-Wort, Ansagen, Stopp & Go. Ausprobieren, was wirkt. Jede(r) ist anders",
+    "hobbys": "Folie: Hobbys, die die Finger wach halten, von fein bis weniger fein: Stricken, Malen, Instrument spielen, Puzzeln, Arbeiten mit Ton, Gärtnern",
+    "hilfsmittel": "Folie Hilfsmittel: Fotos von Magnetknöpfen, einer Knöpfhilfe, einer Strumpfanziehhilfe und Slip-in-Schuhen",
+    "merksatz": "Schlussfolie: „Ihre Hände sind das Orchester. Sie dirigieren.“ Darunter Logo und Kontaktdaten von SELMA Zuhause",
+}
+INLINE_IMG.update({f"haende-{k}.webp": (f"haende-{k}.webp", 1600, 900, "slide", alt) for k, alt in HAENDE_SLIDES.items()})
 
 FREEZING_H2 = {"Was beim Freezing passiert", "Was es gibt, was es kostet", "Wie SELMA Zuhause unterstützt"}
 EXT = '<span class="sr-only"> (öffnet in neuem Tab)</span>'
@@ -97,6 +128,8 @@ def transform(slug, html):
         name, w, h, size, alt = INLINE_IMG[key]
         new = soup.new_tag("figure", attrs={"class": f"fig fig-{size}"})
         new.append(soup.new_tag("img", attrs={"src": "img/" + name, "width": str(w), "height": str(h), "alt": alt, "loading": "lazy"}))
+        cap = fig.find("figcaption")
+        if cap: new.append(cap.extract())  # caption written in the article text stays under the image
         fig.replace_with(new)
 
     # Headings are bold already
