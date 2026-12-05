@@ -165,7 +165,7 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
   .site-header:not(.is-landing) .header-phone .num{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 }
 
-@media (min-width:1001px) and (max-width:1199px){.header-inner{gap:16px}.main-nav ul{gap:0}.main-nav ul a{padding:0 11px}}
+@media (min-width:1001px) and (max-width:1199px){.header-inner{gap:16px}.main-nav ul{gap:0}.main-nav ul a{padding:0 8px}}
 
 /* ============ Sections ============ */
 .section{padding-block:var(--space-section)}
@@ -531,6 +531,11 @@ a.chip:hover{background:var(--mint);color:var(--navy)}
 .crumbs a{display:inline-flex;align-items:center;min-height:44px;color:var(--teal-strong)}
 .crumbs [aria-current]{color:var(--navy)}
 .page-head .crumbs{margin-bottom:6px}
+/* /kiez: Infonachmittag, Illustration wie auf dem Flyer */
+.kz-head{padding-bottom:clamp(40px,5vw,72px)}
+.kz-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,4vw,56px);align-items:end}
+.kz-ill{display:block;width:100%;height:auto}
+@media (max-width:860px){.kz-grid{grid-template-columns:1fr}.kz-ill{max-width:340px;margin-inline:auto}}
 .post-card .byline{margin-top:2px}
 
 .article-head{padding-block:clamp(24px,3.5vw,48px) clamp(128px,15vw,210px)}

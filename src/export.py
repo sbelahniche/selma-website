@@ -33,7 +33,7 @@ PAGE_DESC = {p["path"].strip("/"): p.get("metaDesc") or None for p in json.load(
 # Language versions that point to each other (hreflang): German start page and the English page
 HREFLANG = {"/": "de", "/en": "en"}
 
-FORM_NAMES = (("form-erst", "erstgespraech"), ("form-ws", "workshop"), ("form-wl", "warteliste"))
+FORM_NAMES = (("form-erst", "erstgespraech"), ("form-ev-kiez", "anmeldung-kiez"), ("form-ws", "workshop"), ("form-wl", "warteliste"))
 
 FONTS = """@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/atkinson-next-400.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/atkinson-next-700.woff2) format("woff2")}
