@@ -531,6 +531,13 @@ a.chip:hover{background:var(--mint);color:var(--navy)}
 .kz-head{padding-bottom:clamp(40px,5vw,72px)}
 .kz-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(24px,4vw,56px);align-items:end}
 .kz-ill{display:block;width:100%;height:auto}
+.kz-facts{list-style:none;display:grid;gap:14px;margin-top:24px}
+.kz-facts li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center}
+.kz-ic{width:44px;height:44px;border-radius:12px;background:var(--white);color:var(--teal-strong);display:grid;place-items:center}
+.kz-ic .icon{width:22px;height:22px}
+.kz-head .btn-row{margin-top:28px}
+.kz-speakers{max-width:60ch}
+.kz-speakers a{color:var(--teal-strong);text-decoration:underline;text-underline-offset:3px}
 @media (max-width:860px){.kz-grid{grid-template-columns:1fr}.kz-ill{max-width:340px;margin-inline:auto}}
 .post-card .byline{margin-top:2px}
 
