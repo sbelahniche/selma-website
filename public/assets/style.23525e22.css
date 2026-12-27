@@ -892,6 +892,13 @@ body.no-callbar .call-bar{display:none}
 .wc-karten li p,.wc-drei .kosten-col p{font-size:var(--fs-body)}
 @media (max-width:900px){.wc-drei .kosten-col:first-child{border-top:0;padding-top:0}}
 .kosten-note{margin-top:28px;max-width:70ch}
+@media (min-width:861px){.kosten-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kosten-extra{margin-top:clamp(36px,4vw,52px);padding:clamp(22px,3vw,34px);background:var(--mint);border-radius:var(--r-card);color:var(--navy);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px clamp(24px,4vw,56px)}
+.kosten .kosten-extra h3,.kosten .kosten-extra strong{color:var(--navy)}
+.kosten-extra a{color:var(--teal-strong)}
+.kosten-extra p + p{margin-top:12px}
+.kosten-extra .kosten-frei{margin-bottom:6px;font-weight:700;color:var(--teal-strong)}
+@media (max-width:860px){.kosten-extra{grid-template-columns:1fr}}
 @media (min-width:1000px){.services-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* Vergleich Ergotherapie / Wohn-Check */
 .vgl{width:100%;max-width:980px;border-collapse:separate;border-spacing:0;color:var(--navy);table-layout:fixed}
