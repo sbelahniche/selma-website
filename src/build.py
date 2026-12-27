@@ -2,6 +2,7 @@ import re, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import blog
 import pages
+import kieze
 B = pathlib.Path(__file__).parent
 OUT = B.parent / "preview" / "index.html"  # single-file preview (not deployed)
 LIVE = "https://www.selmazuhause.de"
@@ -39,7 +40,8 @@ def icon(m):
 def render_body():
     faq = (B / "faq.html").read_text()
     body = (B / "body.html").read_text()
-    body = body.replace("{{BLOG}}", blog.render() + "\n" + pages.render())
+    body = body.replace("{{BLOG}}", blog.render() + "\n" + pages.render() + "\n" + kieze.render())
+    body = kieze.link_lists(body)
     body = body.replace("{{FAQ_START}}", faq.replace("{{FAQ_ID}}", "faq-start").replace("{{FAQ_CONTACT}}", "#kontakt").replace("{{FAQ_BG}}", ""))
     body = body.replace("{{FAQ_LEIST}}", faq.replace("{{FAQ_ID}}", "faq").replace("{{FAQ_CONTACT}}", "#kontakt").replace("{{FAQ_BG}}", ""))
     body = body.replace("{{KARTE}}", (B / "content" / "karte.svg").read_text())  # drawn by src/karte.py

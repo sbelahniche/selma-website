@@ -821,4 +821,9 @@ h1,h2,h3,h4{overflow-wrap:break-word}
   body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 }
 
+/* Kiezseiten: Links in den Stadtteil-Listen */
+.gebiet-list li:has(a){padding:0}
+.gebiet-list li a{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:999px;color:inherit;text-decoration:none}
+.gebiet-list li a:hover{text-decoration:underline}
+
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}

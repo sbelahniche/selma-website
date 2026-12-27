@@ -208,7 +208,7 @@ def main():
         fix_links(p, pid); fix_forms(p, pid)
         section = p.get("data-section") or pid
         title = p.get("data-title")
-        desc = None
+        desc = p.get("data-desc")  # Kiezseiten (src/kieze.py)
         if pid in META:
             title, desc = META[pid]
         elif p.has_attr("data-article"):
@@ -219,7 +219,7 @@ def main():
             desc = excerpt(p)
         landing = p.has_attr("data-landing")
         lang = p.get("data-lang", "de")
-        for a in ("hidden", "data-title", "data-landing", "data-lang"):
+        for a in ("hidden", "data-title", "data-landing", "data-lang", "data-desc"):
             if p.has_attr(a): del p[a]
         html = document(pid, str(p), title, desc, section, "article" if p.has_attr("data-article") else "website", landing, lang)
         fn = OUT / ("index.html" if path[pid] == "/" else path[pid].lstrip("/") + ".html")

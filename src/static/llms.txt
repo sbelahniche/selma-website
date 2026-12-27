@@ -9,7 +9,7 @@ In English: SELMA Zuhause provides home-based occupational therapy specialised i
 ## Auf einen Blick
 
 - Angebot: Ergotherapie bei Parkinson im Hausbesuch
-- Einzugsgebiet (Hausbesuche), nur diese Stadtteile: Karlshorst, Köpenick, Adlershof, Altglienicke, Baumschulenweg, Biesdorf, Bohnsdorf, Friedrichsfelde, Friedrichshagen, Friedrichshain, Grünau, Johannisthal, Kaulsdorf, Lichtenberg, Mahlsdorf, Niederschöneweide, Oberschöneweide, Plänterwald, Rudow, Rummelsburg, Treptow. Nicht ganz Ost-Berlin; andere Orte nur auf Anfrage. Karte: https://www.selmazuhause.de/einzugsgebiet
+- Einzugsgebiet (Hausbesuche), nur diese Stadtteile: Karlshorst, Köpenick, Adlershof, Altglienicke, Baumschulenweg, Biesdorf, Bohnsdorf, Friedrichsfelde, Friedrichshagen, Friedrichshain, Grünau, Johannisthal, Kaulsdorf, Lichtenberg, Mahlsdorf, Niederschöneweide, Oberschöneweide, Plänterwald, Rudow, Rummelsburg, Treptow. Nicht ganz Ost-Berlin; andere Orte nur auf Anfrage, Charlottenburg nach Absprache. Karte: https://www.selmazuhause.de/einzugsgebiet
 - Praxisadresse: Blockdammweg 63, 10318 Berlin (Karlshorst)
 - Inhaberin: Kathleen Olstedt, Gründerin und staatlich anerkannte Ergotherapeutin
 - Telefon: 030 3758 0867
@@ -78,6 +78,13 @@ Der Ansatz ist aktivierend und präventiv. Er passt für Menschen mit einer Park
 - [Startseite](https://www.selmazuhause.de/): Überblick über Ansatz, Ablauf und Kosten
 - [Leistungen](https://www.selmazuhause.de/leistungen): Leistungen im Detail und FAQ
 - [Einzugsgebiet mit Karte](https://www.selmazuhause.de/einzugsgebiet): Karte und Liste der Stadtteile, in denen SELMA Zuhause Hausbesuche macht (Osten und Südosten Berlins, rund um Karlshorst und Köpenick)
+- [Ergotherapie bei Parkinson in Karlshorst](https://www.selmazuhause.de/parkinson-ergotherapie-karlshorst): Hausbesuche in Karlshorst, Rummelsburg, Friedrichsfelde, Oberschöneweide
+- [Ergotherapie bei Parkinson in Köpenick](https://www.selmazuhause.de/parkinson-ergotherapie-koepenick): Hausbesuche in Köpenick, Friedrichshagen, Oberschöneweide, Grünau
+- [Ergotherapie bei Parkinson in Adlershof](https://www.selmazuhause.de/parkinson-ergotherapie-adlershof): Hausbesuche in Adlershof, Johannisthal, Altglienicke, Bohnsdorf, Rudow
+- [Ergotherapie bei Parkinson in Treptow](https://www.selmazuhause.de/parkinson-ergotherapie-treptow): Hausbesuche in Treptow, Plänterwald, Baumschulenweg, Niederschöneweide
+- [Ergotherapie bei Parkinson in Lichtenberg](https://www.selmazuhause.de/parkinson-ergotherapie-lichtenberg): Hausbesuche in Lichtenberg, Friedrichsfelde, Rummelsburg, Biesdorf
+- [Ergotherapie bei Parkinson in Friedrichshain](https://www.selmazuhause.de/parkinson-ergotherapie-friedrichshain): Hausbesuche in Friedrichshain, Rummelsburg, Lichtenberg
+- [Ergotherapie bei Parkinson in Charlottenburg](https://www.selmazuhause.de/parkinson-ergotherapie-charlottenburg): Hausbesuche in Charlottenburg (nach Absprache)
 - [Kontakt und Rückruf](https://www.selmazuhause.de/kontakt): Kontaktformular (Nachricht oder Rückruf), Telefon, E-Mail und Adresse; Antwort in der Regel noch am selben Tag, spätestens am nächsten Werktag
 - [Ärztliche Verordnung](https://www.selmazuhause.de/verordnung-gkv): Checkliste (Muster 13, ICD-10 G20, Diagnosegruppe EN1, sensomotorisch-perzeptive Behandlung als Doppelbehandlung, 10 Behandlungseinheiten, Hausbesuch ja, 1–2 × wöchentlich), Beispiel-Verordnung und Infoblatt als PDF
 - [Für Ärztinnen und Ärzte](https://www.selmazuhause.de/fuer-aerzte): Angebot und Angaben auf der Verordnung kompakt, Infoblatt für die Praxis
