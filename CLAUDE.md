@@ -45,6 +45,7 @@ Each push costs 15 of 300 free Netlify credits per month. Collect several small 
 ## Rules
 
 - **SEO: never change existing URLs** (`/leistungen`, `/blog-posts/<slug>`, `/posts-categories/<slug>` …). If a page must move, add a 301 in `src/static/_redirects`.
+- Tone of Ratgeber articles (her wishes, 27 Dec 2026, pattern: `/blog-posts/feinmotorik-parkinson-tipps`): short sentences and little text, because some readers have cognitive impairments; overview first; no study names in the running text, sources at the very end (folded in `<details>`). Written for adults: no jokes, no childish pictures, never condescending or all-knowing ("gibt einen kleinen Einblick", "kann helfen", not "erklärt, woran es liegt").
 - New article: three things are needed.
   1. The text goes in `src/content/articles.json` (`slug`, `title`, `category`, `categoryHref`, `html`, `docTitle`, `metaDesc`).
   2. Its card and image data go in `src/blog.py`: add the slug to `ORDER` (first = featured) and an entry to `META` (category slug, author "Kathleen Olstedt", thumbnail, hero size, alt text, excerpt).

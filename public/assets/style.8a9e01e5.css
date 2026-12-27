@@ -826,5 +826,13 @@ h1,h2,h3,h4{overflow-wrap:break-word}
 .gebiet-list li a{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:999px;color:inherit;text-decoration:none}
 .gebiet-list li a:hover{text-decoration:underline}
 .cert-text{list-style:none;padding:0;display:grid;gap:6px}
+/* Ratgeber Feinmotorik: Beispielsatz, der wie die Handschrift bei Parkinson kleiner wird */
+.prose .shrink{background:var(--mint);border-radius:20px;padding:20px 24px;color:var(--navy);font-weight:700;line-height:1.3}
+.shrink .s1{font-size:clamp(1.6rem,7vw,2.4rem)}.shrink .s2{font-size:clamp(1.35rem,5.6vw,1.9rem)}.shrink .s3{font-size:1.2rem}.shrink .s4{font-size:.95rem}
+.prose ol:not([class]){padding-left:1.5em}
+.prose ol:not([class]) li{margin-top:.35em}
+.prose details summary{cursor:pointer;font-weight:700;color:var(--teal-strong);min-height:48px;display:flex;align-items:center;gap:10px}
+.prose details summary::before{content:"+"}
+.prose details[open] summary::before{content:"\2212"}
 
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}

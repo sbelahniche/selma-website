@@ -27,7 +27,7 @@ META = {
         cat="bewegung-training", author="Kathleen Olstedt", thumb="blog-haende.webp", tw=1100, th=733,
         date=("2026-11-30", "30. November 2026"),
         hero=(1600, 900), alt="Kathleen Olstedt hält ihren Vortrag am Pult der Deutschen Parkinson Vereinigung. Auf der Leinwand die Folie „Mit Medikamenten geht es zügiger. Aber nicht automatisch geschickter.“",
-        excerpt="Knöpfe, Socken, Handy: Warum kleine Handgriffe bei Parkinson oft mühsam werden und fünf Tipps mit kleinen Übungen. Aus dem Vortrag von Kathleen Olstedt, SELMA Zuhause, beim Kreativtag der dPV."),
+        excerpt="Knöpfe, Socken, Handy: ein kleiner Einblick, warum Handgriffe bei Parkinson mühsam werden können, und fünf Strategien zum Ausprobieren."),
     "s2k-leitlinie-parkinson-ergotherapie": dict(
         cat="grundlagen-leitlinie", author="Kathleen Olstedt", thumb="blog-leitlinie.webp", tw=1100, th=733,
         date=("2026-11-08", "8. November 2026"),
@@ -86,6 +86,12 @@ HAENDE_SLIDES = {
     "merksatz": "Schlussfolie: „Ihre Hände sind das Orchester. Sie dirigieren.“ Darunter Logo und Kontaktdaten von SELMA Zuhause",
 }
 INLINE_IMG.update({f"haende-{k}.webp": (f"haende-{k}.webp", 1600, 900, "slide", alt) for k, alt in HAENDE_SLIDES.items()})
+# Details cut out of the slides, so that nobody has to read small slide text
+INLINE_IMG.update({
+    "haende-achten.webp": ("haende-achten.webp", 418, 359, "small", "Zeichnung: oben werden die Achten immer kleiner, unten macht das Wort „Groß!“ sie wieder groß"),
+    "haende-fingerflicks.webp": ("haende-fingerflicks.webp", 358, 359, "small", "Zeichnung: weit gespreizte Hand mit Laserstrahlen aus den Fingerspitzen"),
+    "haende-knopf-schritte.webp": ("haende-knopf-schritte.webp", 1072, 332, "wide", "Fünf Bilder einer Frau beim Knöpfen: Große Hand, Greifen, Hingucken, Ansetzen, Durchziehen"),
+})
 
 FREEZING_H2 = {"Was beim Freezing passiert", "Was es gibt, was es kostet", "Wie SELMA Zuhause unterstützt"}
 EXT = '<span class="sr-only"> (öffnet in neuem Tab)</span>'
