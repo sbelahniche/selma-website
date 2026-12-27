@@ -869,7 +869,7 @@ body.no-callbar .call-bar{display:none}
 .wc-blatt{background:var(--white);border:clamp(12px,2vw,24px) solid var(--mint);border-radius:var(--r-card);padding:clamp(18px,2.4vw,28px)}
 .wc-blatt h3{font-size:var(--fs-h3)}
 .wc-klein{font-size:var(--fs-small);line-height:1.5;color:var(--slate);margin-top:6px}
-.wc-kopf,.wc-befund li{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1.4fr);gap:18px}
+.wc-kopf,.wc-befund li{display:grid;grid-template-columns:88px minmax(0,1fr) minmax(0,1.35fr);gap:24px}
 .wc-kopf{margin:18px 0 10px;font-weight:700;color:var(--teal-strong)}
 .wc-kopf span:nth-child(2){color:#8a3a1c}
 .wc-befund{list-style:none;line-height:1.4}
@@ -880,12 +880,12 @@ body.no-callbar .call-bar{display:none}
 .wc-ic circle{fill:var(--navy);stroke:none}
 .wc-ic .o{stroke:#f0936a;stroke-width:5}
 .wc-problem,.wc-vorschlag{border-radius:14px;padding:14px 18px;color:var(--navy)}
-.wc-problem{position:relative;background:#ffd9c9;display:flex;align-items:center}
+.wc-problem{position:relative;background:#ffd9c9}
 .wc-problem::after{content:"";position:absolute;right:-11px;top:calc(50% - 12px);border:12px solid transparent;border-right:0;border-left-color:#ffd9c9}
 .wc-vorschlag{background:var(--mint-soft);display:grid;gap:4px;justify-items:start;align-content:start}
 .wc-vorschlag h4{font-size:var(--fs-h4);line-height:1.25}
 .wc-tag{margin-top:6px;background:var(--white);border-radius:14px;padding:4px 12px;font-size:var(--fs-small);font-weight:700;color:var(--teal-strong)}
-.wc-fuss{border-top:1px solid var(--line);padding-top:16px;font-weight:700;color:var(--teal-strong)}
+.wc-fuss{border-top:1px solid var(--line);padding-top:16px;color:var(--navy)}
 .wc-preis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
 .wc-preis p{margin-top:16px}
 .wc-preis .btn{margin-top:28px}
@@ -912,3 +912,14 @@ body.no-callbar .call-bar{display:none}
 .wc-tag{white-space:nowrap}
 .wc-karten li p,.wc-drei .kosten-col p{font-size:var(--fs-body)}
 @media (max-width:900px){.wc-drei .kosten-col:first-child{border-top:0;padding-top:0}}
+.wc-problem,.wc-vorschlag{padding:20px 24px;line-height:1.5}
+.wc-vorschlag{gap:12px}
+.wc-vorschlag dl{margin:0;display:grid;gap:6px}
+.wc-vorschlag dl div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px}
+.wc-vorschlag dt{font-weight:700;color:var(--teal-strong)}
+.wc-vorschlag dd{margin:0}
+.wc-vorschlag .wc-tag{margin-top:2px}
+.wc-dazu{margin-top:clamp(40px,5vw,64px)}
+.wc-vier{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:0}
+.wc-vier .p-ic{background:var(--mint)}
+@media (max-width:640px){.wc-vier{grid-template-columns:1fr}.wc-befund li{gap:14px}.wc-problem,.wc-vorschlag{padding:16px 18px}.wc-vorschlag dl div{grid-template-columns:76px minmax(0,1fr)}}
