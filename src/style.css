@@ -821,3 +821,4 @@ h1,h2,h3,h4{overflow-wrap:break-word}
 .gebiet-list li:has(a){padding:0}
 .gebiet-list li a{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:999px;color:inherit;text-decoration:none}
 .gebiet-list li a:hover{text-decoration:underline}
+.cert-text{list-style:none;padding:0;display:grid;gap:6px}
