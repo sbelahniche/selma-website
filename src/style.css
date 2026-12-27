@@ -886,6 +886,10 @@ body.no-callbar .call-bar{display:none}
 }
 .wc-karten li p,.wc-drei .kosten-col p{font-size:var(--fs-body)}
 @media (max-width:900px){.wc-drei .kosten-col:first-child{border-top:0;padding-top:0}}
+.kosten-note{margin-top:28px;max-width:70ch}
+.lv .lv-zahlt{margin-top:6px;padding-top:16px;border-top:2px solid var(--navy)}
+.lv .lv-zahlt strong{display:block}
+@media (min-width:641px){.lv li{grid-template-rows:auto 1fr auto}}
 /* Bericht mit Blasen */
 .wb{--ecke:44px;list-style:none;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);grid-template-rows:100px auto auto auto 34px;align-items:center}
 .wb > li:not(.wb-papier){display:contents}
