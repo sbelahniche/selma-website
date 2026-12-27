@@ -10,6 +10,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
       <ul>
         <li><a href="#leistungen" data-nav>Leistungen</a></li>
+        <li><a href="#wohn-check" data-nav>Wohn-Check</a></li>
         <li><a href="#verordnung-gkv" data-nav>Verordnung</a></li>
         <li><a href="#ratgeber" data-nav>Ratgeber</a></li>
         <li><a href="#kontakt" data-nav>Kontakt</a></li>
@@ -112,7 +113,7 @@
         <li class="ansatz-card rv" style="--d:240ms">
           <div class="media rv-img" style="--d:240ms"><img src="img/ansatz-umgebung-v3.webp" width="500" height="500" alt="" loading="lazy"></div>
           <div><h3>Wohnumfeld &amp; Hilfsmittel <em>anpassen</em></h3>
-          <p>Wir schauen gemeinsam, was in Wohnung und Alltag jetzt mehr Sicherheit gibt, helfen bei Anträgen und üben die Nutzung.</p></div>
+          <p>Wir beraten, was in Wohnung und Alltag jetzt mehr Sicherheit gibt, probieren es gemeinsam aus und üben die Nutzung. Komplett mit Berichten und Koordination: <a href="#wohn-check">der Wohn-Check</a>.</p></div>
         </li>
       </ul>
       <div class="after-cards rv"><a class="btn btn-ghost" href="#leistungen">Zu den Leistungen<span class="btn-ic">{{i:arrow}}</span></a></div>
@@ -218,11 +219,11 @@
         </div>
         <div class="kosten-col rv" style="--d:120ms">
           <h3>Zuschüsse</h3>
-          <p>Für Wohnraumanpassungen und Hilfsmittel gibt es oft <strong>Zuschüsse von Pflege- und Krankenkasse</strong>. Wir besprechen mit Ihnen, was möglich ist, und helfen beim Antrag mit ergotherapeutischen Berichten.</p>
+          <p>Für Wohnraumanpassungen und Hilfsmittel gibt es oft <strong>Zuschüsse von Pflege- und Krankenkasse</strong>. Wir besprechen mit Ihnen, was möglich ist. Berichte für den Antrag und die Koordination mit Fachbetrieben gibt es im <a href="#wohn-check">Wohn-Check</a>.</p>
         </div>
         <div class="kosten-col rv" style="--d:240ms">
           <h3>Privat &amp; Selbstzahlende</h3>
-          <p>Für <strong>Privatversicherte und Selbstzahlende</strong> orientieren sich die Kosten am <span class="num">1,3</span>-fachen Kassensatz. Vor- und Nachbereitung sowie alle Berichte sind enthalten.</p>
+          <p>Für <strong>Privatversicherte und Selbstzahlende</strong> orientieren sich die Kosten am <span class="num">1,3</span>-fachen Kassensatz. Vor- und Nachbereitung sowie der Therapiebericht sind enthalten.</p>
         </div>
       </div>
       <div class="after-cards btn-row rv" style="--d:320ms"><a class="btn btn-ghost" href="#faq-start-kosten">Mehr zu Kosten &amp; Erstattung<span class="btn-ic">{{i:arrow}}</span></a></div>
@@ -326,12 +327,12 @@
         <li class="service rv" style="--d:0ms">
           <div class="media rv-img"><img src="img/leist-rollator.webp" width="900" height="600" alt="" loading="lazy"></div>
           <h3>Hilfsmittel einsetzen</h3>
-          <p>Der richtige Rollator, das passende Hilfsmittel bei Freezing, die sinnvolle Aufstehhilfe: Hilfsmittel wirken nur, wenn sie zu Person, Wohnung und Alltag passen. Wir wählen mit Ihnen aus und erproben direkt bei Ihnen zu Hause. Beim Antrag unterstützen wir Sie mit einem therapeutischen Bericht.</p>
+          <p>Der richtige Rollator, das passende Hilfsmittel bei Freezing, die sinnvolle Aufstehhilfe: Hilfsmittel wirken nur, wenn sie zu Person, Wohnung und Alltag passen. Wir wählen mit Ihnen aus und erproben direkt bei Ihnen zu Hause. Ausführliche Berichte für Anträge gehören zum <a href="#wohn-check">Wohn-Check</a>.</p>
         </li>
         <li class="service rv" style="--d:140ms">
           <div class="media rv-img" style="--d:140ms"><img src="img/leist-handlauf.webp" width="900" height="600" alt="" loading="lazy"></div>
           <h3>Wohnraum anpassen</h3>
-          <p>Wir begleiten Wohnraumanpassungen von der Planung über die Umsetzung bis zur sicheren Nutzung im Alltag. Wir prüfen Maße, Übergänge und Bewegungsabläufe direkt vor Ort. Auch beim Antrag auf einen Zuschuss unterstützen wir.</p>
+          <p>Wir schauen vor Ort auf Übergänge und Bewegungsabläufe, beraten zu Anpassungen und üben die sichere Nutzung im Alltag. Planung, Berichte für Anträge und Koordination mit Fachbetrieben übernehmen wir im <a href="#wohn-check">Wohn-Check</a>.</p>
         </li>
       </ul>
       <div class="after-cards btn-row rv"><a class="btn btn-primary" href="#kontakt">Rückruf anfordern<span class="btn-ic">{{i:arrow}}</span></a><a class="btn btn-ghost" href="tel:+493037580867">Anrufen: <span class="num">030 3758 0867</span></a></div>
@@ -339,6 +340,152 @@
   </section>
 
   {{FAQ_LEIST}}
+</div>
+
+<!-- ======================= WOHN-CHECK (Privatleistung, seit Jan 2027) ======================= -->
+<div data-page id="wohn-check" data-title="Wohn-Check · SELMA Zuhause" hidden>
+  <section class="page-head bg-mint wc-head" aria-labelledby="wc-title">
+    <div class="wrap">
+      <div>
+        <h1 id="wc-title" class="rv-split" tabindex="-1"><span class="hl">Wohn-Check</span> bei Parkinson und Bewegungsstörungen</h1>
+        <p class="lead rv" style="--d:120ms"><strong>Das komplette Paket: ausführliche Analyse, Berichte für Anträge und Koordination. Wir begleiten den ganzen Weg bis zur Umsetzung.</strong></p>
+        <p class="lead rv" style="--d:180ms">Der richtige Rollator, der passende Wannenlift, Strategien für Bewegung und Alltag: Zertifizierte Ergotherapie prüft vor Ort und neutral, was jetzt einen Unterschied macht.</p>
+        <div class="btn-row rv" style="--d:240ms"><a class="btn btn-primary" href="#kontakt">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a><p class="wc-kurz"><strong><span class="num">450 €</span> für das ganze Paket</strong>Private Leistung, ohne Verordnung</p></div>
+      </div>
+      <img class="wc-bild" src="img/wc-haustuer.svg" width="380" height="570" alt="Zeichnung: Eine Therapeutin mit SELMA-Koffer geht durch eine offene Wohnungstür">
+    </div>
+  </section>
+
+  <section class="section kosten" aria-label="Das macht den Wohn-Check aus">
+    <div class="wrap">
+      <div class="kosten-cols wc-drei">
+        <div class="kosten-col rv"><h2>Wir beraten neutral.</h2><p>Wir bekommen keine Provision von Anbietern. Wir sagen, was wirklich passt, und auch, was nicht gebraucht wird.</p></div>
+        <div class="kosten-col rv" style="--d:120ms"><h2>Wir sind vom Fach.</h2><p>Zertifizierte Ergotherapie mit Schwerpunkt Parkinson. Fortgebildet in Wohnraumanpassung (CAPS), Sturzprävention (ZPP) und Bewegungstherapie (LSVT BIG®, PWR!Moves®).</p></div>
+        <div class="kosten-col rv" style="--d:240ms"><h2>Wir helfen beim Antrag.</h2><p>Wir schreiben die fachliche Begründung für Anträge auf Hilfsmittel und Umbau. Über die Bewilligung entscheidet die Kasse.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="wc-themen">
+    <div class="wrap">
+      <div class="section-head"><h2 id="wc-themen" class="rv-split">Darum geht es beim Wohn-Check</h2>
+        <p class="rv" style="--d:120ms">Welcher Rollator passt? Muss das Bad umgebaut werden? Womit fangen wir an? Wir gehen gemeinsam durch die Wohnung. Daraus wird ein Plan, der zur Bewegung, zur Wohnung und zum Alltag passt. Und wir helfen, ihn umzusetzen.</p></div>
+      <ul class="wc-karten">
+        <li class="rv"><img src="img/wc-hilf.webp" width="800" height="642" alt="" loading="lazy"><h3>Das passende Hilfsmittel</h3><p>Rollator, Wannenlift, Aufstehhilfe: Wir prüfen, was zur Bewegung und zur Wohnung passt. Und ob vorhandene Hilfsmittel richtig eingestellt sind.</p></li>
+        <li class="rv" style="--d:120ms"><img src="img/wc-wohn.webp" width="800" height="830" alt="" loading="lazy"><h3>Eine unterstützende Wohnraumanpassung</h3><p>Bad, Treppe, Türen, Licht: Wir schauen, was den Alltag leichter und sicherer macht. Und ob ein Umbau wirklich nötig ist oder noch warten kann.</p></li>
+        <li class="wc-extra rv"><img src="img/wc-strat.webp" width="480" height="673" alt="" loading="lazy"><div><h3>Ergänzend: Alltags- und Bewegungsstrategien</h3><p>Manchmal ist noch kein Umbau und kein Hilfsmittel nötig. Dann zeigen wir sichere Bewegungsroutinen, zum Beispiel beim Aufstehen oder Drehen. Sie helfen auch beim Umgang mit Hilfsmitteln und nach einer Anpassung der Wohnung.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section bg-mist" aria-labelledby="wc-ablauf">
+    <div class="wrap">
+      <div class="section-head"><h2 id="wc-ablauf" class="rv-split">So läuft der Wohn-Check ab</h2></div>
+      <ol class="phases" role="list">
+        <li class="phase rv" style="--d:0ms">
+          <div class="phase-top" aria-hidden="true"><span class="phase-no">1</span><span class="phase-track"></span></div>
+          <h3>Fragebogen vorab.</h3>
+          <p>Ein paar kurze Fragen: Was ist im Alltag schwierig? So kommen wir vorbereitet.</p>
+        </li>
+        <li class="phase rv" style="--d:400ms">
+          <div class="phase-top" aria-hidden="true"><span class="phase-no">2</span><span class="phase-track"></span></div>
+          <h3>90 Minuten vor Ort.</h3>
+          <p>Wir schauen auf die Bewegung zu Hause und prüfen Räume und vorhandene Hilfsmittel.</p>
+        </li>
+        <li class="phase rv" style="--d:0ms">
+          <div class="phase-top" aria-hidden="true"><span class="phase-no">3</span><span class="phase-track"></span></div>
+          <h3>Der Bericht.</h3>
+          <p>Eine Fassung für Sie mit klaren Empfehlungen und eine ausführliche als Begründung für Anträge.</p>
+        </li>
+        <li class="phase rv" style="--d:400ms">
+          <div class="phase-top" aria-hidden="true"><span class="phase-no">4</span><span class="phase-track"></span></div>
+          <h3>Wir koordinieren.</h3>
+          <p>Wenn Sie wollen, sprechen wir mit geeigneten Fachbetrieben und Sanitätshäusern, damit aus den Empfehlungen wirksame Lösungen werden.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="wc-bericht">
+    <div class="wrap wc-bericht">
+      <div class="wc-blatt rv">
+        <h3>Auszug aus einem Bericht</h3>
+        <p class="wc-klein">Beispiel: Frau M., 74, Parkinson, lebt mit ihrem Mann in einem Haus mit Treppe. Person und Modell sind erfunden.</p>
+        <p class="wc-kopf" aria-hidden="true"><span></span><span>Das fällt auf</span><span>Unser Vorschlag</span></p>
+        <ul class="wc-befund">
+          <li>
+            <div class="wc-ort"><span class="wc-ic"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M11 11H20L39 43M29 27L17 43"/><path class="o" d="M20 27H40"/><circle cx="16" cy="45" r="5"/><circle cx="40" cy="45" r="5"/></svg></span>Gehen</div>
+            <p class="wc-problem">Der Oberkörper neigt sich beim Gehen nach vorn.</p>
+            <div class="wc-vorschlag"><h4>Parkinson-Rollator mit Umkehrbremse</h4><p>Modell: Mustermobil P1</p><span class="wc-tag">Auf Rezept möglich</span></div>
+          </li>
+          <li>
+            <div class="wc-ort"><span class="wc-ic"><svg viewBox="0 0 56 56" aria-hidden="true"><path class="o" d="M20 10V22H36"/><path d="M7 31H49M11 31V36Q11 46 21 46H35Q45 46 45 36V31"/></svg></span>Bad</div>
+            <p class="wc-problem">Der Einstieg in die Wanne ist unsicher.</p>
+            <div class="wc-vorschlag"><h4>Wannen-Drehstuhl mit Armlehnen</h4><p>Mit fester Bewegungsroutine. Duschumbau noch nicht nötig.</p><span class="wc-tag">Auf Rezept möglich</span></div>
+          </li>
+          <li>
+            <div class="wc-ort"><span class="wc-ic"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 47H18V38H28V29H38V20H48"/><path class="o" d="M10 32L38 7"/></svg></span>Treppe</div>
+            <p class="wc-problem">Auf der Treppe fehlt sicherer Halt.</p>
+            <div class="wc-vorschlag"><h4>Zweiter Handlauf</h4><p>Über die letzte Stufe hinaus, mit Bewegungsroutine. Lift derzeit nicht nötig.</p><span class="wc-tag">Zuschuss ab Pflegegrad 1</span></div>
+          </li>
+        </ul>
+        <p class="wc-fuss">Im echten Bericht stehen konkrete Modelle. Die Begründungen schreiben wir.</p>
+      </div>
+      <div>
+        <h2 id="wc-bericht" class="rv-split">Hinter jeder Empfehlung steckt genaues Hinsehen</h2>
+        <p class="rv">Der Auszug zeigt nur einen kleinen Teil. Zu jedem Wohn-Check gehört:</p>
+        <ul class="principles">
+          <li class="rv"><span class="p-ic">{{i:check}}</span><div><h3>Sturz- und Bewegungsanalyse</h3><p>Gehen, Drehen, Aufstehen, mit Tests und im echten Alltag</p></div></li>
+          <li class="rv"><span class="p-ic">{{i:check}}</span><div><h3>Wohnraumanalyse</h3><p>Raum für Raum, nach einem festen Verfahren (HOME FAST)</p></div></li>
+          <li class="rv"><span class="p-ic">{{i:check}}</span><div><h3>Abwägung</h3><p>Hilfsmittel, Umbau oder eine neue Routine</p></div></li>
+          <li class="rv"><span class="p-ic">{{i:check}}</span><div><h3>Begründung und Koordination</h3><p>Bericht, Anträge, Fachbetriebe</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-peach" aria-labelledby="wc-preis">
+    <div class="wrap wc-preis">
+      <div class="rv">
+        <h2 id="wc-preis"><span class="wc-zahl num">450 €</span> für das ganze Paket</h2>
+        <p>In der Ergotherapie auf Verordnung beraten wir auch zu Wohnraum und Hilfsmitteln. Der Wohn-Check ist das komplette Paket, mit Berichten und Koordination.</p>
+        <p>Private Leistung, ohne Verordnung buchbar. <a href="#wc-warum-privat">Warum privat?</a></p>
+        <a class="btn btn-primary" href="#kontakt">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a>
+      </div>
+      <ul class="rv" style="--d:120ms">
+        <li><strong>Fragebogen vorab</strong>Damit der Hausbesuch gut vorbereitet ist</li>
+        <li><strong><span class="num">90</span> Minuten Hausbesuch</strong>Anfahrt inklusive, rund um Karlshorst und Köpenick und in Charlottenburg. <a href="#einzugsgebiet">Karte</a></li>
+        <li><strong>Bericht mit klaren Empfehlungen</strong>Hilfsmittel, Wohnraum und Hinweise für Bewegung und Alltag</li>
+        <li><strong>Therapeutischer Bericht für Anträge</strong>Fachliche Begründung und Infos zur Antragstellung</li>
+        <li><strong>Bis zu <span class="num">2</span> Stunden Koordination</strong>Mit Fachbetrieben und Sanitätshäusern. Mehr nach Absprache möglich.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section faq" aria-labelledby="wc-fragen">
+    <div class="wrap">
+      <div class="faq-aside"><h2 id="wc-fragen" class="rv-split">Fragen zum Wohn-Check</h2>
+        <p class="rv">Ihre Frage ist nicht dabei? Rufen Sie an: <a class="num" href="tel:+493037580867">030 3758 0867</a></p></div>
+      <div class="faq-list">
+      <details class="faq-item rv">
+        <summary>Kann ich den Check für meine Eltern anfragen?<span class="plus" aria-hidden="true">{{i:plus}}</span></summary>
+        <div class="faq-body"><p>Ja, sehr gern. Angehörige gehören dazu und sind am besten beim Hausbesuch dabei. Wenn das nicht klappt, teilen wir mit Einverständnis Ihrer Eltern auch den Bericht.</p></div>
+      </details>
+      <details class="faq-item rv" id="wc-warum-privat">
+        <summary>Warum ist der Wohn-Check eine Privatleistung?<span class="plus" aria-hidden="true">{{i:plus}}</span></summary>
+        <div class="faq-body"><p>Hilfsmittel und Wohnraum gehören auch zu unserer <a href="#leistungen">Ergotherapie auf Verordnung</a>: Wir beraten, probieren aus und üben die Nutzung. Das komplette Paket mit ausführlicher Analyse, Berichten für Anträge und Koordination mit Fachbetrieben übernehmen die Kassen bisher nicht. Deshalb bieten wir es privat an.</p><p>Wir setzen uns derzeit aktiv für eine Aufnahme in die Regelversorgung ein.</p></div>
+      </details>
+      <details class="faq-item rv">
+        <summary>Sind Hilfsmittel und Umbau im Preis enthalten?<span class="plus" aria-hidden="true">{{i:plus}}</span></summary>
+        <div class="faq-body"><p>Nein, sie werden direkt beim jeweiligen Anbieter bezahlt. Die Kasse kann sich beteiligen: Viele Hilfsmittel gibt es auf Rezept. Für Umbauten ist ab Pflegegrad 1 ein Zuschuss von bis zu <span class="num">4.180 €</span> möglich, der bei kleineren Maßnahmen auch die gesamten Kosten decken kann. Unser Bericht liefert die Begründung, die endgültige Entscheidung liegt bei der Kasse.</p></div>
+      </details>
+      <details class="faq-item rv">
+        <summary>Ich möchte Hilfe beim Üben der Bewegungsroutinen. Geht das?<span class="plus" aria-hidden="true">{{i:plus}}</span></summary>
+        <div class="faq-body"><p>Ja. Beim Wohn-Check zeigen wir passende Routinen. Regelmäßig üben wir sie in unserer <a href="#verordnung-gkv">Ergotherapie auf Verordnung</a>, ebenfalls zu Hause.</p></div>
+      </details>
+      </div>
+    </div>
+  </section>
 </div>
 
 <!-- ======================= RATGEBER ======================= -->
@@ -488,7 +635,7 @@
       <ul>
         <li><strong>Bewegung und Transfers:</strong> Training alltagsrelevanter Bewegungen mit Ansätzen aus LSVT BIG® und PWR!Moves®, Strategien bei Freezing.</li>
         <li><strong>Sturzprävention:</strong> Sturzrisiken im Alltag und in der Wohnung erkennen und gezielt senken.</li>
-        <li><strong>Hilfsmittel und Wohnraum:</strong> Auswahl und Erprobung vor Ort, therapeutische Berichte für Anträge bei Kranken- und Pflegekasse.</li>
+        <li><strong>Hilfsmittel und Wohnraum:</strong> Beratung und Erprobung vor Ort. Ausführliche Berichte für Anträge und Koordination mit Fachbetrieben als Privatleistung im <a href="#wohn-check">Wohn-Check</a>.</li>
         <li><strong>Angehörige:</strong> Anleitung und Beratung im Alltag, um Überlastung vorzubeugen.</li>
       </ul>
       <p>Die Behandlung läuft als Programm: Nach dem Befund kommen wir fünf Wochen lang einmal wöchentlich zur Doppelbehandlung (90 Minuten). Danach folgt in der Regel eine Pause, in der die Patientinnen und Patienten das Gelernte selbstständig anwenden, und anschließend ein weiterer Durchlauf. Mit Einwilligung Ihrer Patientinnen und Patienten stimmen wir uns mit Ihrer Praxis ab.</p>
@@ -807,11 +954,11 @@
         </div>
         <div class="kosten-col rv" style="--d:120ms">
           <h3>Grants</h3>
-          <p>For home adaptations and assistive devices, <strong>long-term care and health insurance</strong> often contribute: from care level 1 (Pflegegrad 1) up to <span class="num">€4,180</span> for adaptations in the home. We help with the application and write the therapy reports.</p>
+          <p>For home adaptations and assistive devices, <strong>long-term care and health insurance</strong> often contribute: from care level 1 (Pflegegrad 1) up to <span class="num">€4,180</span> for adaptations in the home. We advise on what is possible. Reports for applications are part of our private home check (<span lang="de">Wohn-Check</span>).</p>
         </div>
         <div class="kosten-col rv" style="--d:240ms">
           <h3>Private &amp; self-payers</h3>
-          <p>Costs are based on <span class="num">1.3</span> times the statutory rate: a 90-minute home visit currently costs <span class="num">€242.78</span>. Preparation, follow-up and all reports are included. So far, private insurers have reimbursed our invoices without objection.</p>
+          <p>Costs are based on <span class="num">1.3</span> times the statutory rate: a 90-minute home visit currently costs <span class="num">€242.78</span>. Preparation, follow-up and the therapy report are included. So far, private insurers have reimbursed our invoices without objection.</p>
         </div>
       </div>
     </div>
@@ -921,6 +1068,7 @@
         <ul class="foot-nav">
           <li><a href="#start">Start</a></li>
           <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#wohn-check">Wohn-Check</a></li>
           <li><a href="#ratgeber">Ratgeber</a></li>
           <li><a href="#verordnung-gkv">Verordnung</a></li>
           <li><a href="#fuer-aerzte">Für Ärztinnen und Ärzte</a></li>

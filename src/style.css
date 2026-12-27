@@ -843,3 +843,72 @@ body.no-callbar .call-bar{display:none}
 .en-txt p{margin:4px 0 0}
 .en-card .btn{flex:none}
 @media (max-width:760px){.en-card{flex-wrap:wrap;align-items:flex-start;padding:20px;gap:14px}.en-txt{flex:1 1 calc(100% - 58px)}.en-card .btn{width:100%;justify-content:center}}
+
+/* ============ Wohn-Check ============ */
+.wc-head .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,5vw,72px);align-items:center}
+.wc-head h1{max-width:none;font-size:clamp(2.125rem,1.4rem + 2.6vw,3.5rem)}
+.wc-head h1 .hl{background:linear-gradient(transparent 68%,var(--peach) 68%)}
+.wc-bild{width:100%;max-width:380px;height:auto;margin-inline:auto}
+.wc-kurz{line-height:1.4;color:var(--navy)}
+.page-head .btn-row .wc-kurz{margin:0}
+.wc-kurz strong{display:block}
+.wc-drei{border-top:0}
+.wc-drei .kosten-col{padding-top:0}
+.wc-drei h2{font-size:var(--fs-h3);margin-bottom:12px}
+.wc-karten{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.wc-karten li{background:var(--mint);border-radius:var(--r-card);padding:clamp(24px,3vw,36px);display:grid;gap:14px;align-content:start}
+.wc-karten li:nth-child(2){background:#ffd9c9}
+.wc-karten li p{color:var(--navy)}
+.wc-karten li > img{width:100%;height:clamp(180px,22vw,270px);object-fit:contain;margin-bottom:10px}
+.wc-karten .wc-extra{grid-column:1/-1;grid-template-columns:180px minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;background:transparent;border:2px solid var(--mint)}
+.wc-karten .wc-extra > img{height:180px;margin:0}
+.wc-extra h3{font-size:var(--fs-h4);margin-bottom:10px}
+.wc-bericht{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,64px);align-items:center}
+.wc-bericht .principles .p-ic{background:var(--mint)}
+.wc-bericht h2{font-size:clamp(1.75rem,1.4rem + 1.4vw,2.5rem);margin-bottom:18px}
+.wc-blatt{background:var(--white);border:clamp(12px,2vw,24px) solid var(--mint);border-radius:var(--r-card);padding:clamp(18px,2.4vw,28px)}
+.wc-blatt h3{font-size:var(--fs-h3)}
+.wc-klein{font-size:var(--fs-small);line-height:1.5;color:var(--slate);margin-top:6px}
+.wc-kopf,.wc-befund li{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1.4fr);gap:18px}
+.wc-kopf{margin:18px 0 10px;font-weight:700;color:var(--teal-strong)}
+.wc-kopf span:nth-child(2){color:#8a3a1c}
+.wc-befund{list-style:none;line-height:1.4}
+.wc-befund li{padding:16px 0;border-top:1px solid var(--line)}
+.wc-ort{display:grid;gap:6px;justify-items:center;align-content:start;font-weight:700;color:var(--navy)}
+.wc-ic{width:76px;height:76px;border-radius:16px;background:var(--mint);display:grid;place-items:center}
+.wc-ic svg{width:56px;height:56px;fill:none;stroke:var(--navy);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.wc-ic circle{fill:var(--navy);stroke:none}
+.wc-ic .o{stroke:#f0936a;stroke-width:5}
+.wc-problem,.wc-vorschlag{border-radius:14px;padding:14px 18px;color:var(--navy)}
+.wc-problem{position:relative;background:#ffd9c9;display:flex;align-items:center}
+.wc-problem::after{content:"";position:absolute;right:-11px;top:calc(50% - 12px);border:12px solid transparent;border-right:0;border-left-color:#ffd9c9}
+.wc-vorschlag{background:var(--mint-soft);display:grid;gap:4px;justify-items:start;align-content:start}
+.wc-vorschlag h4{font-size:var(--fs-h4);line-height:1.25}
+.wc-tag{margin-top:6px;background:var(--white);border-radius:14px;padding:4px 12px;font-size:var(--fs-small);font-weight:700;color:var(--teal-strong)}
+.wc-fuss{border-top:1px solid var(--line);padding-top:16px;font-weight:700;color:var(--teal-strong)}
+.wc-preis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+.wc-preis p{margin-top:16px}
+.wc-preis .btn{margin-top:28px}
+.wc-preis h2{font-size:var(--fs-h3)}
+.wc-zahl{display:block;font-size:clamp(4rem,3rem + 5vw,6.5rem);line-height:1;margin-bottom:12px}
+.wc-preis ul{list-style:none}
+.wc-preis li{padding:18px 0;border-bottom:2px solid var(--navy)}
+.wc-preis li:first-child{padding-top:0}
+.wc-preis li:last-child{border-bottom:0}
+.wc-preis li strong{display:block;font-size:var(--fs-h4);color:var(--navy)}
+@media (max-width:900px){
+  .wc-head .wrap,.wc-bericht,.wc-preis{grid-template-columns:1fr}
+  .wc-bild{max-width:260px}
+}
+@media (max-width:640px){
+  .wc-karten{grid-template-columns:1fr}
+  .wc-karten .wc-extra{grid-template-columns:1fr}
+  .wc-kopf{grid-template-columns:1fr 1fr}
+  .wc-kopf span:first-child{display:none}
+  .wc-befund li{grid-template-columns:1fr;gap:14px}
+  .wc-ort{justify-items:start}
+  .wc-problem::after{left:28px;right:auto;top:auto;bottom:-11px;border:12px solid transparent;border-bottom:0;border-top-color:#ffd9c9}
+}
+.wc-tag{white-space:nowrap}
+.wc-karten li p,.wc-drei .kosten-col p{font-size:var(--fs-body)}
+@media (max-width:900px){.wc-drei .kosten-col:first-child{border-top:0;padding-top:0}}
