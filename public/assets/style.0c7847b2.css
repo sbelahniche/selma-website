@@ -891,9 +891,20 @@ body.no-callbar .call-bar{display:none}
 .wc-karten li p,.wc-drei .kosten-col p{font-size:var(--fs-body)}
 @media (max-width:900px){.wc-drei .kosten-col:first-child{border-top:0;padding-top:0}}
 .kosten-note{margin-top:28px;max-width:70ch}
-.lv .lv-zahlt{margin-top:6px;padding-top:16px;border-top:2px solid var(--navy)}
-.lv .lv-zahlt strong{display:block}
-@media (min-width:641px){.lv li{grid-template-rows:auto 1fr auto}}
+@media (min-width:1000px){.services-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Vergleich Ergotherapie / Wohn-Check */
+.vgl{width:100%;max-width:980px;border-collapse:separate;border-spacing:0;color:var(--navy);table-layout:fixed}
+.vgl th,.vgl td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid #d5dfe2;line-height:1.45}
+.vgl tbody th{font-weight:400;padding-left:0}
+.vgl thead th{font-size:var(--fs-h4);border-bottom:0;border-radius:18px 18px 0 0}
+.vgl thead td{border-bottom:0}
+.vgl tr>:nth-child(2){background:var(--mint)}
+.vgl tr>:nth-child(3){background:#ffd9c9}
+.vgl tr>:nth-child(2),.vgl tr>:nth-child(3){border-bottom-color:rgba(28,57,76,.14);border-left:10px solid #fff;background-clip:padding-box}
+.vgl tbody tr:last-child>*{border-bottom:0}
+.vgl tbody tr:last-child td{border-radius:0 0 18px 18px}
+.vgl-ja svg{width:24px;height:24px;color:var(--teal)}
+@media (max-width:640px){.vgl th,.vgl td{padding:12px 10px;font-size:16px;overflow-wrap:break-word;hyphens:auto}.vgl tbody th{padding-right:6px}.vgl thead th{font-size:17px}.vgl tr>:nth-child(2),.vgl tr>:nth-child(3){border-left-width:5px}}
 /* Bericht mit Blasen */
 .wb{--ecke:44px;list-style:none;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);grid-template-rows:100px auto auto auto 34px;align-items:center}
 .wb > li:not(.wb-papier){display:contents}
