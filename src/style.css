@@ -870,8 +870,7 @@ body.no-callbar .call-bar{display:none}
 .wc-preis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
 .wc-preis p{margin-top:16px}
 .wc-preis .btn{margin-top:28px}
-.wc-preis h2{font-size:var(--fs-h3)}
-.wc-zahl{display:block;font-size:clamp(4rem,3rem + 5vw,6.5rem);line-height:1;margin-bottom:12px}
+.wc-preis .wc-zahl{margin-top:12px;font-size:var(--fs-h4);font-weight:700;color:var(--navy)}
 .wc-preis ul{list-style:none}
 .wc-preis li{padding:18px 0;border-bottom:2px solid var(--navy)}
 .wc-preis li:first-child{padding-top:0}
