@@ -247,7 +247,12 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
 .ansatz-card .media img{width:100%;height:100%;object-fit:contain}
 .ansatz-card h3 em{font-style:normal;color:var(--teal-strong)}
 .ansatz-card p{max-width:40ch}
-.ansatz-card .ansatz-extra{margin-top:20px;padding-top:18px;border-top:2px solid var(--peach)}
+.wc-hinweis{margin-top:clamp(36px,4vw,56px);color:var(--navy)}
+.wc-hinweis h3{font-size:1.25rem;line-height:1.3;margin:0}
+.wc-ergo{background:var(--white);color:var(--navy)}
+.wc-ergo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding-block:20px}
+.wc-ergo p{margin:0}
+.wc-ergo .jump{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin:0;font-weight:700;white-space:nowrap}
 .after-cards{margin-top:clamp(36px,4vw,56px)}
 @media (max-width:900px){
   .cards-3{grid-template-columns:1fr}
