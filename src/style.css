@@ -911,13 +911,13 @@ body.no-callbar .call-bar{display:none}
 .wb-blase p{color:var(--navy);margin-top:4px}
 .wb-tag{display:inline-block;white-space:nowrap;margin-top:14px;background:var(--white);border-radius:999px;padding:5px 14px;font-size:var(--fs-small);font-weight:700;color:var(--teal-deep)}
 @media (max-width:760px){
-  .wb{--ecke:26px;grid-template-columns:92px minmax(0,1fr);grid-template-rows:84px auto auto auto 18px}
+  .wb{--ecke:26px;grid-template-columns:80px minmax(0,1fr);grid-template-rows:84px auto auto auto 18px}
   .wb-papier{padding:22px 0;display:flex;justify-content:center;align-items:flex-start}
   .wb-kopf b,.wb-text{display:none}
   .wb-zeile{padding:0;justify-content:center}
   .wb-zeile .wc-ic{width:60px;height:60px;border-radius:14px}
   .wb-zeile .wc-ic svg{width:44px;height:44px}
-  .wb-blase,.wb > li:nth-child(3) .wb-blase{margin-left:30px;padding:18px 20px 20px;border-radius:26px}
-  .wb-blase::before,.wb > li:nth-child(3) .wb-blase::before{width:46px}
+  .wb-blase,.wb > li:nth-child(3) .wb-blase{margin-left:22px;padding:18px 16px 20px;border-radius:26px}
+  .wb-blase::before,.wb > li:nth-child(3) .wb-blase::before{width:32px}
   .wb-tag{padding:5px 11px;letter-spacing:-.01em}
 }
