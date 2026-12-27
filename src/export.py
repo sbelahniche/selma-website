@@ -219,9 +219,11 @@ def main():
             desc = excerpt(p)
         landing = p.has_attr("data-landing")
         lang = p.get("data-lang", "de")
-        for a in ("hidden", "data-title", "data-landing", "data-lang", "data-desc"):
+        no_callbar = p.has_attr("data-no-callbar")  # Eventseite: Anruf-Leiste verdeckte den Anmelde-Knopf
+        for a in ("hidden", "data-title", "data-landing", "data-lang", "data-desc", "data-no-callbar"):
             if p.has_attr(a): del p[a]
         html = document(pid, str(p), title, desc, section, "article" if p.has_attr("data-article") else "website", landing, lang)
+        if no_callbar: html = html.replace("<body>", '<body class="no-callbar">', 1)
         fn = OUT / ("index.html" if path[pid] == "/" else path[pid].lstrip("/") + ".html")
         fn.parent.mkdir(parents=True, exist_ok=True)
         fn.write_text(html)

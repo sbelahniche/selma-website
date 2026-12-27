@@ -409,6 +409,11 @@
   /* ---------- Karte: auf schmalen Bildschirmen mittig starten (Karlshorst) ---------- */
   document.querySelectorAll(".karte-scroll").forEach(function (el) { el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; });
 
+  /* ---------- Veranstaltungshinweis nach dem Termin ausblenden ---------- */
+  document.querySelectorAll(".event-note[data-until]").forEach(function (el) {
+    if (Date.now() > Date.parse(el.dataset.until)) el.hidden = true;
+  });
+
   /* ---------- Boot ---------- */
   armReveals(document.getElementById("main"), false);
   frame();

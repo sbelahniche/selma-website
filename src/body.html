@@ -78,6 +78,20 @@
     </div>
   </div>
 
+  <!-- Hinweis auf die nächste Veranstaltung, blendet sich nach data-until selbst aus (app-site.js) -->
+  <aside class="event-note" data-until="2027-02-15T18:00:00+01:00" aria-labelledby="event-note-title">
+    <div class="wrap">
+      <div class="en-card">
+        <span class="kz-ic">{{i:calendar}}</span>
+        <div class="en-txt">
+          <h2 id="event-note-title">Info-Nachmittag „Parkinson &amp; Alltag“</h2>
+          <p>Montag, 15. Februar, 16 bis 18 Uhr in Lichtenberg. Eintritt frei.</p>
+        </div>
+        <a class="btn btn-ghost" href="#kiez">Zur Anmeldung<span class="btn-ic">{{i:arrow}}</span></a>
+      </div>
+    </div>
+  </aside>
+
   <section class="section" aria-labelledby="ansatz-title">
     <div class="wrap">
       <div class="section-head">
@@ -556,7 +570,7 @@
 </div>
 
 <!-- ======================= VERANSTALTUNG LICHTENBERG (Feb 2027) ======================= -->
-<div data-page id="kiez" data-title="Parkinson &amp; Alltag · Infonachmittag Lichtenberg / Friedrichshain · SELMA Zuhause" hidden>
+<div data-page id="kiez" data-no-callbar data-title="Parkinson &amp; Alltag · Infonachmittag Lichtenberg / Friedrichshain · SELMA Zuhause" hidden>
   <section class="page-head bg-mint kz-head" aria-labelledby="kz-title">
     <div class="wrap kz-grid">
       <div>
@@ -565,7 +579,7 @@
       <p class="lead rv" style="--d:120ms">Praktische Impulse für Menschen mit Parkinson und ihre Angehörigen</p>
       <ul class="kz-facts rv" style="--d:160ms">
         <li><span class="kz-ic">{{i:calendar}}</span><span><strong>Montag, 15. Februar 2027</strong></span></li>
-        <li><span class="kz-ic">{{i:clock}}</span><span><strong><span class="num">16:00</span> bis <span class="num">18:00</span> Uhr</strong><br>Offene Tür ab <span class="num">15:30</span> Uhr</span></li>
+        <li><span class="kz-ic">{{i:clock}}</span><span><strong>16 bis 18 Uhr</strong><br>Offene Tür ab 15:30 Uhr</span></li>
         <li><span class="kz-ic">{{i:pin}}</span><span><strong>oskar | freiwilligenagentur lichtenberg</strong><br>Weitlingstraße 89, 10317 Berlin</span></li>
       </ul>
       <div class="btn-row rv" style="--d:240ms"><a class="btn btn-primary" href="#kz-anmeldung">Jetzt anmelden<span class="btn-ic">{{i:arrow}}</span></a></div>

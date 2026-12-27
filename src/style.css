@@ -830,3 +830,16 @@ h1,h2,h3,h4{overflow-wrap:break-word}
 .prose details summary{cursor:pointer;font-weight:700;color:var(--teal-strong);min-height:48px;display:flex;align-items:center;gap:10px}
 .prose details summary::before{content:"+"}
 .prose details[open] summary::before{content:"\2212"}
+/* Eventseite: keine Anruf-Leiste, sie verdeckte „Jetzt anmelden“ */
+body.no-callbar{padding-bottom:0}
+body.no-callbar .call-bar{display:none}
+/* Hinweis auf die nächste Veranstaltung (Startseite) */
+.event-note{margin-top:clamp(28px,4vw,44px)}
+.event-note[hidden]{display:none}
+.en-card{display:flex;align-items:center;gap:18px;padding:20px 28px;border-radius:24px;background:var(--mint)}
+.en-card .kz-ic{flex:none}
+.en-txt{flex:1;min-width:0}
+.en-txt h2{font-size:1.25rem;line-height:1.3;margin:0}
+.en-txt p{margin:4px 0 0}
+.en-card .btn{flex:none}
+@media (max-width:760px){.en-card{flex-wrap:wrap;align-items:flex-start;padding:20px;gap:14px}.en-txt{flex:1 1 calc(100% - 58px)}.en-card .btn{width:100%;justify-content:center}}
