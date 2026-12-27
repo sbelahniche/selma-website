@@ -243,6 +243,7 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
 .ansatz-card .media img{width:100%;height:100%;object-fit:contain}
 .ansatz-card h3 em{font-style:normal;color:var(--teal-strong)}
 .ansatz-card p{max-width:40ch}
+.ansatz-card .ansatz-extra{margin-top:20px;padding-top:18px;border-top:2px solid var(--peach)}
 .after-cards{margin-top:clamp(36px,4vw,56px)}
 @media (max-width:900px){
   .cards-3{grid-template-columns:1fr}
