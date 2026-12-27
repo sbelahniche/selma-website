@@ -921,3 +921,6 @@ body.no-callbar .call-bar{display:none}
   .wb-blase::before,.wb > li:nth-child(3) .wb-blase::before{width:32px}
   .wb-tag{padding:5px 11px;letter-spacing:-.01em}
 }
+.anliegen{display:flex;align-items:center;gap:12px;margin-bottom:24px;padding:14px 18px;border-radius:14px;background:var(--mint-soft);color:var(--navy)}
+.anliegen[hidden]{display:none}
+.anliegen .icon{flex:none;width:24px;height:24px;color:var(--teal-strong)}

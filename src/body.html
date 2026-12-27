@@ -350,7 +350,7 @@
         <h1 id="wc-title" class="rv-split" tabindex="-1"><span class="hl">Wohn-Check</span> bei Parkinson und Bewegungsstörungen</h1>
         <p class="lead rv" style="--d:120ms"><strong>Das komplette Paket: ausführliche Analyse, Berichte für Anträge und Koordination. Wir begleiten den Weg bis zur Umsetzung.</strong></p>
         <p class="lead rv" style="--d:180ms">Der richtige Rollator, der passende Wannenlift, Strategien für Bewegung und Alltag: Zertifizierte Ergotherapie prüft vor Ort und neutral, was jetzt einen Unterschied macht.</p>
-        <div class="btn-row rv" style="--d:240ms"><a class="btn btn-primary" href="#kontakt">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a><p class="wc-kurz"><strong><span class="num">450 €</span> für das ganze Paket</strong>Private Leistung, ohne Verordnung</p></div>
+        <div class="btn-row rv" style="--d:240ms"><a class="btn btn-primary" href="/kontakt?anliegen=wohn-check">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a><p class="wc-kurz"><strong><span class="num">450 €</span> für das ganze Paket</strong>Private Leistung, ohne Verordnung</p></div>
       </div>
       <img class="wc-bild" src="img/wc-haustuer.svg" width="380" height="570" alt="Zeichnung: Eine Therapeutin mit SELMA-Koffer geht durch eine offene Wohnungstür">
     </div>
@@ -435,7 +435,7 @@
         <p class="wc-zahl">450 € Festpreis</p>
         <p>In der Ergotherapie auf Verordnung beraten wir auch zu Wohnraum und Hilfsmitteln. Im Wohn-Check kommen die ausführliche Analyse, die Berichte und die Koordination dazu.</p>
         <p>Private Leistung, ohne Verordnung buchbar. <a href="#wc-warum-privat">Warum privat?</a></p>
-        <a class="btn btn-primary" href="#kontakt">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a>
+        <a class="btn btn-primary" href="/kontakt?anliegen=wohn-check">Termin anfragen<span class="btn-ic">{{i:arrow}}</span></a>
       </div>
       <ul class="rv" style="--d:120ms">
         <li><strong>Fragebogen vorab</strong>Damit der Hausbesuch gut vorbereitet ist</li>
@@ -663,6 +663,9 @@
     <div class="wrap">
       <div class="form-card rv">
         <form id="form-erst" novalidate data-done="Vielen Dank! Wir haben Ihre Nachricht erhalten und melden uns umgehend, in der Regel noch am selben Tag.">
+          <!-- Anliegen: steht in der Mail; der Wohn-Check verlinkt mit ?anliegen=wohn-check (app-site.js) -->
+          <input type="hidden" name="anliegen" value="Allgemeine Anfrage">
+          <p class="anliegen" id="k-anliegen" hidden>{{i:check}}<span>Ihre Anfrage: <strong>Wohn-Check</strong></span></p>
           <div class="form-summary" hidden tabindex="-1"></div>
           <div class="form-grid">
             <div class="field full">
