@@ -276,15 +276,6 @@
     if (input.type === "email" && v && !emailRe.test(v)) return "Bitte prüfen Sie die E-Mail-Adresse, z. B. name@beispiel.de.";
     return "";
   }
-  // Kontaktformular: Anfrage kommt vom Wohn-Check (/kontakt?anliegen=wohn-check)
-  var anl = document.getElementById("k-anliegen");
-  if (anl && new URLSearchParams(location.search).get("anliegen") === "wohn-check") {
-    anl.hidden = false;
-    document.querySelector('#form-erst [name="anliegen"]').value = "Wohn-Check";
-    var msgLabel = document.querySelector('label[for="k-msg"]');
-    if (msgLabel) msgLabel.firstChild.textContent = "Stadtteil und Ihre Nachricht ";
-  }
-
   $$("form[data-done]").forEach(function (form) {
     var summary = form.querySelector(".form-summary");
     // Radio-Gruppen werden über ihr erstes Feld geprüft

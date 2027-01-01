@@ -263,6 +263,18 @@ a:hover{color:var(--teal-deep);text-decoration-thickness:3px}
   .ansatz-card .media{aspect-ratio:16/10}
 }
 
+/* Heading first, then image, then text (Kathleen, Jan 2027): otherwise it is unclear which heading an image belongs to */
+@media (min-width:901px),(max-width:560px){
+  .ansatz-card{row-gap:14px}
+  .ansatz-card > div:not(.media){display:contents}
+  .ansatz-card h3{order:-1;margin:0;align-self:end}
+  .ansatz-card p{margin:0}
+}
+@media (max-width:560px){.cards-3{row-gap:44px}}
+@media (min-width:901px){
+  .ansatz-card{grid-row:span 4;grid-template-rows:subgrid}
+}
+
 /* Early / principles */
 .early .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,6vw,96px);align-items:center}
 .collage{position:relative;padding:0 14% 12% 0}
@@ -960,5 +972,41 @@ body.no-callbar .call-bar{display:none}
 .anliegen{display:flex;align-items:center;gap:12px;margin-bottom:24px;padding:14px 18px;border-radius:14px;background:var(--mint-soft);color:var(--navy)}
 .anliegen[hidden]{display:none}
 .anliegen .icon{flex:none;width:24px;height:24px;color:var(--teal-strong)}
+
+/* ============ Drei Säulen (Jan. 2027) ============ */
+.saeule-nr{display:inline-grid;place-items:center;width:1.7em;height:1.7em;margin-right:.45em;border-radius:50%;background:var(--navy);color:#fff;font-size:.72em;font-weight:700;line-height:1;vertical-align:.12em}
+.ansatz-card .more-link,.service .more-link{margin-top:10px}
+.ansatz-card .more-link a,.service .more-link a{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-weight:700}
+.more-link a .icon{width:22px;height:22px;flex:none}
+.bsp{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:28px}
+.bsp li{background:var(--mint);border-radius:var(--r-card);padding:clamp(22px,2.6vw,34px);color:var(--navy)}
+.bsp li h3{font-size:var(--fs-h4);margin-bottom:10px;color:var(--navy)}
+.bsp li p{color:var(--navy)}
+@media (max-width:860px){.bsp{grid-template-columns:1fr;gap:16px}}
+/* Ratgeber: Schritte mit Bild */
+.prose ol.schritte{list-style:none;padding:0;margin:28px 0;counter-reset:s;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.prose ol.schritte li{counter-increment:s;margin:0;padding:0}
+.prose ol.schritte li::before{content:none}
+.prose ol.schritte .fig{margin:0 0 12px}
+.prose ol.schritte .fig img{width:100%;height:auto;display:block;border-radius:18px}
+.prose ol.schritte h3{margin:0 0 12px;color:var(--navy)}
+.prose ol.schritte h3::before{content:counter(s);display:inline-grid;place-items:center;width:1.6em;height:1.6em;margin-right:.45em;border-radius:50%;background:var(--navy);color:#fff;font-size:.85em}
+.prose ol.schritte p{margin:0}
+@media (max-width:640px){.prose ol.schritte{grid-template-columns:1fr}}
+.prose .fig-weg{max-width:620px;margin-inline:auto}
+.prose .fig-step img,.prose .fig-weg img{mix-blend-mode:multiply}
+.prose ol.schritte p + p{margin-top:14px}
+@media (min-width:641px){
+  .prose ol.schritte .breit{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto 1fr;column-gap:28px;align-items:start}
+  .prose ol.schritte .breit > *{grid-column:1}
+  .prose ol.schritte .breit > .fig{grid-column:2;grid-row:1/span 4;margin:0}
+}
+.prose ol.bilder{list-style:none;padding:0;margin:28px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.prose ol.bilder li{margin:0;padding:0}
+.prose ol.bilder .fig{margin:0 0 12px}
+.prose ol.bilder .fig img{width:100%;height:auto;display:block}
+.prose ol.bilder h3{margin:0 0 12px;color:var(--navy)}
+.prose ol.bilder p{margin:0}
+@media (max-width:640px){.prose ol.bilder{grid-template-columns:1fr}}
 
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}

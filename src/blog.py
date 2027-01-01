@@ -14,6 +14,9 @@ CATS = {
 
 # Order as on the live Ratgeber page (featured first, then "Aktuelle Beiträge")
 ORDER = [
+    "bewegungsroutinen-parkinson",
+    "sicher-im-bad-parkinson",
+    "parkinson-rollator",
     "feinmotorik-parkinson-tipps",
     "s2k-leitlinie-parkinson-ergotherapie",
     "parkinson-medikamente-nebenwirkungen-alltag",
@@ -23,6 +26,21 @@ ORDER = [
 ]
 
 META = {
+    "bewegungsroutinen-parkinson": dict(
+        cat="bewegung-training", author="Kathleen Olstedt", thumb="blog-routinen.webp", tw=900, th=600,
+        date=("2027-01-01", "1. Januar 2027"),
+        hero=(1600, 900), alt="Zwei Zeichnungen: Eine Frau beugt sich auf dem Stuhl nach vorn, dann steht sie aufrecht mit offenen Armen",
+        excerpt="Ein kleiner Einblick, warum Aufstehen und Losgehen bei Parkinson schwerfallen können, und eine Routine in sechs Schritten mit Bildern."),
+    "sicher-im-bad-parkinson": dict(
+        cat="hilfsmittel-wohnraum", author="Kathleen Olstedt", thumb="blog-bad.webp", tw=900, th=600,
+        date=("2027-01-01", "1. Januar 2027"),
+        hero=(1600, 900), alt="Zwei Zeichnungen: Eine Frau sitzt auf einem Drehsitz über der Badewanne, daneben eine Duschecke mit Klappsitz und Haltegriff über Eck",
+        excerpt="Haltegriffe, Duschsitz, Drehsitz oder Wannenlift: Oft gibt schon wenig Zubehör im Bad mehr Sicherheit. Und die vertraute Badewanne darf häufig bleiben."),
+    "parkinson-rollator": dict(
+        cat="hilfsmittel-wohnraum", author="Kathleen Olstedt", thumb="blog-rollator.webp", tw=900, th=600,
+        date=("2027-01-01", "1. Januar 2027"),
+        hero=(1600, 900), alt="Zwei Zeichnungen: Links läuft der Rollator davon und die Frau beugt sich weit vor, rechts geht sie aufrecht und nah am Rollator",
+        excerpt="Umkehrbremse, Schleppbremse, Laserlinie: ein kleiner Einblick, was ein Parkinson-Rollator anders macht und wie man ihn sicher nutzt. Mit Zeichnungen."),
     "feinmotorik-parkinson-tipps": dict(
         cat="bewegung-training", author="Kathleen Olstedt", thumb="blog-haende.webp", tw=1100, th=733,
         date=("2026-11-30", "30. November 2026"),
@@ -91,6 +109,34 @@ INLINE_IMG.update({
     "haende-achten.webp": ("haende-achten.webp", 418, 359, "small", "Zeichnung: oben werden die Achten immer kleiner, unten macht das Wort „Groß!“ sie wieder groß"),
     "haende-fingerflicks.webp": ("haende-fingerflicks.webp", 358, 359, "small", "Zeichnung: weit gespreizte Hand mit Laserstrahlen aus den Fingerspitzen"),
     "haende-knopf-schritte.webp": ("haende-knopf-schritte.webp", 1072, 332, "wide", "Fünf Bilder einer Frau beim Knöpfen: Große Hand, Greifen, Hingucken, Ansetzen, Durchziehen"),
+})
+
+# Steps in "Bewegungsroutinen, Teil 1": panels from Kathleen's worksheet "Das Große Aufstehen", footprints drawn to match
+INLINE_IMG.update({
+    "routine-weg.webp": ("routine-weg.webp", 960, 820, "weg", "Zeichnung zweier Strecken: Auf der geraden Strecke „Automatik“ steht ein Warnschild. Darunter führt ein zweiter, bewusster Weg ans Ziel"),
+    "routine-kreislauf.webp": ("routine-kreislauf.webp", 960, 640, "step", "Frau sitzt auf einem Stuhl und wippt mit den Füßen"),
+    "routine-vorne.webp": ("routine-vorne.webp", 960, 640, "step", "Frau beugt sich auf der Stuhlkante weit nach vorn"),
+    "routine-gross.webp": ("routine-gross.webp", 960, 640, "step", "Frau richtet sich auf, die Arme sind weit geöffnet"),
+    "routine-stehen.webp": ("routine-stehen.webp", 960, 640, "step", "Zwei Fußabdrücke nebeneinander, beide tragen gleich viel Gewicht"),
+    "routine-standbein.webp": ("routine-standbein.webp", 960, 640, "step", "Zwei Fußabdrücke: Das Gewicht wechselt auf ein Bein, der andere Fuß wird frei"),
+    "routine-schritt.webp": ("routine-schritt.webp", 960, 640, "step", "Ein Fuß bleibt stehen, der andere macht einen großen Schritt nach vorn"),
+})
+
+# Drawings for "Sicher im Bad" (figure from Kathleen's worksheet, bathroom drawn to match)
+INLINE_IMG.update({
+    "bad-dusche.webp": ("bad-dusche.webp", 1200, 800, "weg", "Zeichnung einer bodengleichen Dusche: Der Boden geht ohne Rand in die Dusche über"),
+    "bad-duschecke2.webp": ("bad-duschecke2.webp", 1200, 800, "weg", "Zeichnung einer Duschecke mit vier Nummern: 1 Haltegriff über Eck, 2 Klappsitz an der Wand, 3 Armatur in Reichweite des Sitzes, 4 rutschhemmender Boden"),
+    "bad-drehsitz2.webp": ("bad-drehsitz2.webp", 1200, 800, "step", "Eine Frau sitzt auf einem Drehsitz mit seitlichen Griffen auf dem Wannenrand, daneben Armatur und Duschstange, die Füße stehen außen am Boden, ein Pfeil zeigt die Drehung"),
+    "bad-lift2.webp": ("bad-lift2.webp", 1200, 800, "step", "Ein Wannenlift in der Badewanne: Der Sitz fährt zwischen Wannenrand und Wannenboden auf und ab, daneben Haltegriff und Duschstange"),
+})
+
+# Drawings for "Parkinson-Rollator"
+INLINE_IMG.update({
+    "rollator-weit.webp": ("rollator-weit.webp", 1200, 800, "weg", "Eine Frau beugt sich weit nach vorn, ihre Füße bleiben zurück, der Rollator rollt davon"),
+    "rollator-teile.webp": ("rollator-teile.webp", 1200, 800, "weg", "Zeichnung eines Rollators mit drei Nummern: 1 Umkehrbremse am Griff, 2 Schleppbremse am Hinterrad, 3 Laserlinie am Boden"),
+    "rollator-hebel-zu.webp": ("rollator-hebel-zu.webp", 1200, 800, "step", "Der Bremshebel ist an den Griff gezogen, das Rad rollt"),
+    "rollator-hebel-los.webp": ("rollator-hebel-los.webp", 1200, 800, "step", "Der Bremshebel ist losgelassen, das Rad steht"),
+    "rollator-nah.webp": ("rollator-nah.webp", 1200, 800, "weg", "Eine Frau geht aufrecht und nah am Rollator, ihr Fuß ist zwischen den Hinterrädern"),
 })
 
 FREEZING_H2 = {"Was beim Freezing passiert", "Was es gibt, was es kostet", "Wie SELMA Zuhause unterstützt"}
@@ -236,7 +282,7 @@ def transform(slug, html):
         h.name = f"h{new}"
 
     # Only the attributes we set ourselves survive
-    allowed = {"a": {"href", "class", "target", "rel"}, "img": {"src", "alt", "width", "height", "loading"}, "figure": {"class"}, "video": {"controls", "preload", "playsinline", "width", "height", "poster", "aria-label"}, "source": {"src", "type"}, "p": {"class"}, "em": {"class"}, "span": {"class"}}
+    allowed = {"a": {"href", "class", "target", "rel"}, "img": {"src", "alt", "width", "height", "loading"}, "figure": {"class"}, "video": {"controls", "preload", "playsinline", "width", "height", "poster", "aria-label"}, "source": {"src", "type"}, "p": {"class"}, "em": {"class"}, "span": {"class"}, "ol": {"class"}, "li": {"class"}}
     for t in soup.find_all(True):
         keep = allowed.get(t.name, set())
         for k in list(t.attrs):

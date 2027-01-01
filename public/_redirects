@@ -13,3 +13,5 @@
 /online-beratung   /kontakt   302
 # Videotherapie pausiert (Nov. 2026, RED connect nicht mehr im Einsatz): vorübergehend (302) zu den Patienteninformationen
 /videotherapie   /patienteninformationen   302
+# Wohn-Check (Selbstzahlerpaket) aus dem Angebot genommen (Jan. 2027)
+/wohn-check   /leistungen   301
