@@ -55,6 +55,7 @@ Each push costs 15 of 300 free Netlify credits per month. Collect several small 
   3. Images go in `src/img/`: `art-<slug>.webp` (hero) and a thumbnail `blog-<name>.webp`.
   Copy an existing article as the pattern, then rebuild.
 - **Keep facts consistent everywhere** (pages, FAQ, footer, `llms.txt`):
+  - Operator since 1 Jan 2027: SELMA Zuhause GmbH, Geschäftsführerin Kathleen Olstedt, Amtsgericht Charlottenburg HRB 290940 B, IK 481109967 (Impressum, footer, contract, privacy pages, JSON-LD `legalName`, `llms.txt`). Never "Inhaberin" or "freiberuflich" again. No USt-IdNr. on the site: the old one belonged to her as a person; add one only if the GmbH gets its own
   - Phone 030 3758 0867
   - info@selmazuhause.de
   - Blockdammweg 63, 10318 Berlin
